@@ -10,7 +10,7 @@ con link, APK firmado, iPhone, descarga y QR en curso; sin gasto ni cuentas nuev
 
 ## Qué cambió en v1.2
 
-- **Intro oficial Héctor Valencia v22.3** incrustada al abrir (antes del
+- **Intro oficial Héctor Valencia v22.4** incrustada al abrir (antes del
   menú): un solo ovni, música tropical «Brisa del Golfo», sin saludo,
   final suave, orientación automática vertical/horizontal, botón
   «Saltar ›», reapertura corta en la misma sesión y respeto al sonido
