@@ -1,0 +1,112 @@
+# Enoc: El Archivo Prohibido — v1.2 ULTRA AVANZADO
+
+**© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
+
+> **No te creas el rumor. Abre el archivo y compruébalo jugando.**
+
+Versión local jugable en un solo `index.html` (arte v1.2 incrustado),
+sin librerías externas ni internet para jugar. Héctor aprobó avanzar: publicación gratuita
+con link, APK firmado, iPhone, descarga y QR en curso; sin gasto ni cuentas nuevas.
+
+## Qué cambió en v1.2
+
+- **Intro oficial Héctor Valencia v22.3** incrustada al abrir (antes del
+  menú): un solo ovni, música tropical «Brisa del Golfo», sin saludo,
+  final suave, orientación automática vertical/horizontal, botón
+  «Saltar ›», reapertura corta en la misma sesión y respeto al sonido
+  y «reducir movimiento» guardados. © 2026 Héctor Valencia.
+
+- **Salto visual**: investigador, Sabio y guardián/jefe como sprites
+  fotorrealistas originales grandes y animados (balanceo, inclinación, volteo,
+  resplandor del farol, anillos por nivel y fase del jefe).
+- **Cinemática por capítulo** con el fondo fotorrealista del nivel, el
+  investigador, la pregunta prohibida y aviso de recreación IA; botón SALTAR.
+- **Cinco mundos con trazado y arquitectura propios**, no plantilla repetida:
+  Hermón templo nevado/escalinata; Diluvio ciudad/arca/agua/puentes; Qumrán
+  cuevas/tinajas/rollos; Etiopía iglesia de roca/zanjas/manuscritos;
+  Observatorio anillos/armilares/órbitas.
+- **Suelo texturizado en perspectiva** con textura propia por nivel (sin
+  cuadros planos), fondos fotorrealistas protagonistas con parallax, niebla,
+  reflejos, clima y luz volumétrica simulada.
+- **IA de guardianes**: patrulla, sigilo con línea de vista cortada por muros,
+  detección menor si estás quieto, persecución y jefe por fases con embestida
+  esquivable avisada.
+- Se mantiene todo lo de v1.1: bucle detective, Pasaporte/sellos, caso del
+  día, rutas Fe/Historia/Ciencia, diario/vitrina, tarjeta compartible, modo
+  foto, Archivo Mundial (43 fichas verificadas + guía = 44), Mapa, Detective,
+  Simulador, Civilizaciones, Verdad, Biblioteca, Glosario, Modos, Ayuda y
+  Ajustes.
+- **Gráficos Automático / Bajo / Medio / Alto / Ultra** en Ajustes y pausa,
+  aplicados al instante y guardados.
+- Accesibilidad: letra grande, contraste alto, reducir movimiento, modo
+  tranquilo, subtítulos, voz opcional, vibración opcional y controles grandes.
+- Guardado local compatible: progreso, estrellas, reliquias, récord, sellos,
+  diario, casos, rutas y ajustes.
+
+## Bug «no abre algunas opciones» — corregido y probado con toque real
+
+Causas encontradas y corregidas:
+
+1. Error de inicialización (`RELIC_POS` usado antes de declararse) que podía
+   dejar botones sin respuesta.
+2. El botón SALTAR de la cinemática invisible seguía bloqueando sonido/foto
+   del HUD.
+3. Tarjeta/Caso desde pausa o fin quedaban tapados por esas pantallas
+   (z-index) y la tarjeta despausaba el juego detrás.
+4. Cabecera «‹ Volver» pegajosa al deslizar paneles; cinemática que no bloquea
+   controles; panel que siempre abre aunque un módulo tropiece.
+
+Prueba: `pruebas/qa-botones-v12.mjs` toca con dedo simulado real
+(`Input.dispatchTouchEvent` + `elementFromPoint`) JUGAR, niveles, rutas, los
+14 paneles y sus botones internos, Archivo/buscador/filtros/fuente, Pasaporte,
+Caso, Rutas, Tarjeta, Modos, Ajustes/gráficos, joystick, SALTAR, CORRER,
+INTERACTUAR, foto, pausa, quiz, victoria y VOLVER A JUGAR, en vertical
+360×800 y horizontal 800×360. Registro en
+`pruebas/qa-botones-v12-registro.md` y capturas `pruebas/v12-botones-*.png`.
+Además `pruebas/qa-v12.mjs`: 5 niveles completables, quiz, victoria, gráficos
+en caliente, Archivo 44, caso, tarjeta, foto y consola limpia.
+
+## Arte, paquetes y peso honesto
+
+Recreaciones artísticas originales generadas con IA para este proyecto
+—fondos de los cinco mundos, investigador, Sabio, guardián y texturas—
+etiquetadas como recreación, no fotografía histórica ni evidencia.
+
+- Fondos HD 1920×1080: `assets-hd/` (incrustados hoy en `index.html`).
+- Sprites con alpha y texturas 640×640 por nivel: `assets-v12/`, incrustados en
+  `index.html` para abrir completo como archivo local (personaje/pergamino al
+  inicio, Sabio/guardián en menú, textura de cada nivel al entrar).
+- Paquetes por nivel sin duplicados: `paquetes/manifest.json` y
+  `paquetes/README.md`, con bytes exactos y hashes.
+- **Peso actual: `index.html` completo 4,737,388 B (~4.74 MB)** con fondos HD
+  y arte v1.2 incrustados (los archivos de `assets-v12/` son la fuente para
+  paquetes por nivel y no se cuentan dos veces). Héctor autorizó 150–200 MB
+  solo si aporta calidad real; hoy **no llega** y no se infló con duplicados
+  ni relleno. Para acercarse con calidad real falta producir: cinemáticas
+  reales por capítulo, variantes 4K/PBR y props por nivel, audio/voz con
+  permiso, media licenciada del Archivo Mundial y más capítulos verificados
+  (plan ~170 MB en el manifest). En una entrega futura: aviso de descarga
+  grande por Wi-Fi.
+
+Límite honesto: es realismo cinematográfico de gama alta en navegador/celular
+—arte fotorrealista, texturas, luz y guardianes monumentales—, no
+hiperrealismo de consola.
+
+## Regla de oro
+
+Separar siempre **FE / HISTORIA / CIENCIA / DOCUMENTO DESCLASIFICADO /
+TEORÍA SIN PRUEBA**, con respeto por la fe y sin vender pseudociencia:
+Nibiru sin base científica; Planeta Nueve, hipótesis lejana sin confirmar;
+Milankovitch lento; origen humano evolutivo con fósiles/ADN. Textos antiguos
+parafraseados con fuente. Solo fuentes públicas/legales y desclasificados por
+canales oficiales; desclasificado ≠ automáticamente verdadero.
+
+## Documentos del proyecto
+
+- `investigacion/fuentes-verificadas.md` y `.json`: 43 fichas verificadas.
+- `innovacion-demanda.md`: gancho, retención y prioridades.
+- `misiones-y-dialogos.md`: guion, tutorial, niveles, casos y tarjetas.
+- `qa-director-maximo.md`: criterio P0 y capturas obligatorias.
+- `paquetes/`: manifest, paquetes por nivel y plan de peso real.
+- `pruebas/`: capturas v1.2, QA funcional y QA de botones con toque real.
+- `versiones/index-v1.1-maximo.html`: respaldo de la v1.1.
