@@ -1,509 +1,844 @@
 {
-  "project": "Enoc: El Archivo Prohibido",
-  "version": "1.5 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
-  "copyright": "© 2026 Héctor Valencia",
-  "status": "local v1.4 completa, sin publicar; paquetes reales en manifest-grande.json",
-  "snapshotNote": "Bytes y hashes exactos al cerrar v1.2. index.html es un solo archivo completo: fondos HD y arte v1.2 incrustados en data URI para abrir como archivo local sin canvas contaminado. assets-hd/ y assets-v12/ son la fuente para paquetes por nivel y NO se cuentan dos veces en el peso instalado.",
-  "playableNow": {
-    "path": "index.html",
-    "bytes": 6015672,
-    "sha256": "0f2669fa2da7edbb6ff54012bb40ce1afb7ecbd50551144dd2d9d7f3c0a93006",
-    "note": "Archivo único completo v1.4: 6 capítulos, fondos HD y arte incrustados. Paquetes grandes aparte (manifest-grande.json)."
-  },
-  "alphaMethod": "Fondo negro conectado desde los bordes (canal max<=8, 4-conectado) + cierre morfológico r=9 solo donde hay color (croma>=4 o max>=10) para tapar agujeros en ropa oscura + feather por zonas: banda estrecha 5px/curva dura en ropa y pies, banda ancha 16px/curva suave solo en brillo (farol del personaje, gema del Sabio); interior alpha=255 forzado. Guardián: banda 14px uniforme (alas/humo). Limitación honesta: el bolsillo negro encerrado entre báculo y capa del personaje queda opaco (quitarlo con umbral global agujerea la túnica, probado); invisible sobre escenas oscuras.",
-  "assetsV12": {
-    "characters": [
-      {
-        "path": "assets-v12/personaje.webp",
-        "bytes": 118122,
-        "sha256": "1e087b8c0a56764c95038df8761d0f86a4e9d0dc554e5416bd45084dc8bd600c",
-        "width": 601,
-        "height": 900,
-        "mode": "RGBA",
-        "alpha": {
-          "transparent_pct": 44.0,
-          "semi_pct": 6.1,
-          "opaque_pct": 49.9,
-          "corners_alpha": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      {
-        "path": "assets-v12/sabio.webp",
-        "bytes": 128726,
-        "sha256": "515fc55e49c72028796c261b435cdd925bc8d51dd247007c11b2dd2d546d6b69",
-        "width": 492,
-        "height": 900,
-        "mode": "RGBA",
-        "alpha": {
-          "transparent_pct": 36.7,
-          "semi_pct": 4.8,
-          "opaque_pct": 58.5,
-          "corners_alpha": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      },
-      {
-        "path": "assets-v12/guardian.webp",
-        "bytes": 246956,
-        "sha256": "2f63ca1cc2daf2576cf0d4dbfad5406f6414dfdd35fd63288f7efcdfe32d1cbe",
-        "width": 794,
-        "height": 1000,
-        "mode": "RGBA",
-        "alpha": {
-          "transparent_pct": 23.2,
-          "semi_pct": 8.3,
-          "opaque_pct": 68.5,
-          "corners_alpha": [
-            0,
-            0,
-            0,
-            0
-          ]
-        }
-      }
-    ],
-    "textures640": [
-      {
-        "path": "assets-v12/textura-hermon.webp",
-        "bytes": 167948,
-        "sha256": "d0be3fa3072debd22e0729b60cd9e5d2e7dd2bd19ce80c7c579ea0c5bab3e519",
-        "width": 640,
-        "height": 640,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/textura-diluvio.webp",
-        "bytes": 155668,
-        "sha256": "087574983eadb5f19410753022374ee80a3865b620985d51c5e11d76a0a015fa",
-        "width": 640,
-        "height": 640,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/textura-qumran.webp",
-        "bytes": 169680,
-        "sha256": "4e9b50da9dc299a569696a9465ed9c1f65148d57d36b3b14e65210598971bd80",
-        "width": 640,
-        "height": 640,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/textura-etiopia.webp",
-        "bytes": 173342,
-        "sha256": "08479b4c7a2cb1600ffbef9a5153fee355f327e5cafc094aebb779b85c222607",
-        "width": 640,
-        "height": 640,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/textura-observatorio.webp",
-        "bytes": 157706,
-        "sha256": "701774c3d1035ac2d9474bc2a726fd665fc3486047f7687aac630b21824e2ea2",
-        "width": 640,
-        "height": 640,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/textura-pergamino.webp",
-        "bytes": 135692,
-        "sha256": "2ea9726ac7f9b45f09587a70c9d4b6467586c0ba2819ad8a29521175469f93ae",
-        "width": 640,
-        "height": 640,
-        "mode": "RGB"
-      }
-    ],
-    "processedBytesTotal": 1453840,
-    "textureAtlasOrder3x2": "Hermón, Diluvio, Qumrán / Etiopía, Observatorio, pergamino",
-    "originalsNotInstalled": [
-      {
-        "path": "assets-v12/originales/personaje-original.webp",
-        "bytes": 335274,
-        "sha256": "e53d3fa0da4e30896f0fb6a32608c8b23d7511052a06d1ffed65f5684c0c7fe8",
-        "width": 1152,
-        "height": 2048,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/originales/sabio-original.webp",
-        "bytes": 590598,
-        "sha256": "f5306d778a70fa39fd9bc159723ab0ed6010634149152a5174e54ba61591161b",
-        "width": 1152,
-        "height": 2048,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/originales/guardian-original.webp",
-        "bytes": 774184,
-        "sha256": "216374dfeaeb7b30841fe8e7173bb8b666dd29eb00d6fc73aac2de37bea62d5d",
-        "width": 1408,
-        "height": 1760,
-        "mode": "RGB"
-      },
-      {
-        "path": "assets-v12/originales/texturas-atlas-original.webp",
-        "bytes": 1407108,
-        "sha256": "cab53087156bdbfa51ce00a3d20a583dfd1f8cb8c0c89d0691fe53f541d37ae6",
-        "width": 1920,
-        "height": 1280,
-        "mode": "RGB"
-      }
-    ],
-    "originalsNote": "Originales con nombre claro en assets-v12/originales/ (copias byte a byte de los media-generation-*). Son fuente de producción: NO se instalan ni cuentan en el peso. Los media-generation-* quedan como respaldo de generación y tampoco se empaquetan."
-  },
-  "loadPlan": {
-    "inicio": [
-      "index.html (motor, UI, Archivo Mundial, fondos HD incrustados hoy)",
-      "assets-v12/personaje.webp",
-      "assets-v12/textura-pergamino.webp"
-    ],
-    "precargaEnMenu": [
-      "assets-v12/sabio.webp",
-      "assets-v12/guardian.webp"
-    ],
-    "porNivel": "fondo HD del nivel (hoy incrustado; en carga externa desde assets-hd/) + textura v1.2 del nivel, al entrar a cada capítulo",
-    "bajoDemandaFuturo": [
-      "cinemáticas por capítulo",
-      "audio/voz por nivel",
-      "variantes 4K solo en gráficos Alto/Ultra"
-    ]
-  },
-  "packages": [
-    {
-      "id": "nivel-1-hermon",
-      "name": "Nivel 1 — Monte Hermón",
-      "dir": "paquetes/nivel-1-hermon/",
-      "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
-      "currentAssets": [
-        {
-          "path": "assets-hd/portada-hermon-1920.webp",
-          "bytes": 339304,
-          "sha256": "be62e24d62fa28016806ef6b5f477a59bb5b2d9da8355ba1de32ef98322f8768",
-          "width": 1920,
-          "height": 1080,
-          "mode": "RGB"
-        },
-        {
-          "path": "assets-v12/textura-hermon.webp",
-          "bytes": 167948,
-          "sha256": "d0be3fa3072debd22e0729b60cd9e5d2e7dd2bd19ce80c7c579ea0c5bab3e519",
-          "width": 640,
-          "height": 640,
-          "mode": "RGB"
-        }
-      ],
-      "currentBytes": 507252,
-      "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
-      "targetBudgetMB": 22,
-      "futureContentMB": {
-        "cinematica_30_40s": 8,
-        "fondos_y_variantes_4k": 4,
-        "texturas_materiales_2k": 3,
-        "personajes_props_enemigos": 3,
-        "audio_ambiente_musica_voz": 3,
-        "mundo_datos_misiones": 1
-      }
-    },
-    {
-      "id": "nivel-2-diluvio",
-      "name": "Nivel 2 — El Diluvio comparado",
-      "dir": "paquetes/nivel-2-diluvio/",
-      "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
-      "currentAssets": [
-        {
-          "path": "assets-hd/nivel-diluvio-1920.webp",
-          "bytes": 342544,
-          "sha256": "d75b646796e9df4b0e2e55a9a1edbdf9108356b267222eb2c5ef405437dd440f",
-          "width": 1920,
-          "height": 1080,
-          "mode": "RGB"
-        },
-        {
-          "path": "assets-v12/textura-diluvio.webp",
-          "bytes": 155668,
-          "sha256": "087574983eadb5f19410753022374ee80a3865b620985d51c5e11d76a0a015fa",
-          "width": 640,
-          "height": 640,
-          "mode": "RGB"
-        }
-      ],
-      "currentBytes": 498212,
-      "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
-      "targetBudgetMB": 22,
-      "futureContentMB": {
-        "cinematica_30_40s": 8,
-        "fondos_y_variantes_4k": 4,
-        "texturas_materiales_2k": 3,
-        "personajes_props_enemigos": 3,
-        "audio_ambiente_musica_voz": 3,
-        "mundo_datos_misiones": 1
-      }
-    },
-    {
-      "id": "nivel-3-qumran",
-      "name": "Nivel 3 — Cuevas de Qumrán",
-      "dir": "paquetes/nivel-3-qumran/",
-      "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
-      "currentAssets": [
-        {
-          "path": "assets-hd/nivel-qumran-1920.webp",
-          "bytes": 327660,
-          "sha256": "a61fae122112f4230efed1fa4dd24a514e2004174e5be66bb3fc5c6c772852b7",
-          "width": 1920,
-          "height": 1080,
-          "mode": "RGB"
-        },
-        {
-          "path": "assets-v12/textura-qumran.webp",
-          "bytes": 169680,
-          "sha256": "4e9b50da9dc299a569696a9465ed9c1f65148d57d36b3b14e65210598971bd80",
-          "width": 640,
-          "height": 640,
-          "mode": "RGB"
-        }
-      ],
-      "currentBytes": 497340,
-      "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
-      "targetBudgetMB": 22,
-      "futureContentMB": {
-        "cinematica_30_40s": 8,
-        "fondos_y_variantes_4k": 4,
-        "texturas_materiales_2k": 3,
-        "personajes_props_enemigos": 3,
-        "audio_ambiente_musica_voz": 3,
-        "mundo_datos_misiones": 1
-      }
-    },
-    {
-      "id": "nivel-4-etiopia",
-      "name": "Nivel 4 — El canon de Etiopía",
-      "dir": "paquetes/nivel-4-etiopia/",
-      "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
-      "currentAssets": [
-        {
-          "path": "assets-hd/nivel-etiopia-1920.webp",
-          "bytes": 466848,
-          "sha256": "bf2c2317df3a4ba639813807a2913a948514670499603d80f8ad8fd515394c5a",
-          "width": 1920,
-          "height": 1080,
-          "mode": "RGB"
-        },
-        {
-          "path": "assets-v12/textura-etiopia.webp",
-          "bytes": 173342,
-          "sha256": "08479b4c7a2cb1600ffbef9a5153fee355f327e5cafc094aebb779b85c222607",
-          "width": 640,
-          "height": 640,
-          "mode": "RGB"
-        }
-      ],
-      "currentBytes": 640190,
-      "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
-      "targetBudgetMB": 22,
-      "futureContentMB": {
-        "cinematica_30_40s": 8,
-        "fondos_y_variantes_4k": 4,
-        "texturas_materiales_2k": 3,
-        "personajes_props_enemigos": 3,
-        "audio_ambiente_musica_voz": 3,
-        "mundo_datos_misiones": 1
-      }
-    },
-    {
-      "id": "nivel-5-observatorio",
-      "name": "Nivel 5 — Planeta X y las eras",
-      "dir": "paquetes/nivel-5-observatorio/",
-      "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
-      "currentAssets": [
-        {
-          "path": "assets-hd/nivel-observatorio-1920.webp",
-          "bytes": 435146,
-          "sha256": "da51af7f050fbee6d2575cf6e4e2dc487eb25f1dbd95dfc9fb43af43428b1b0e",
-          "width": 1920,
-          "height": 1080,
-          "mode": "RGB"
-        },
-        {
-          "path": "assets-v12/textura-observatorio.webp",
-          "bytes": 157706,
-          "sha256": "701774c3d1035ac2d9474bc2a726fd665fc3486047f7687aac630b21824e2ea2",
-          "width": 640,
-          "height": 640,
-          "mode": "RGB"
-        }
-      ],
-      "currentBytes": 592852,
-      "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
-      "targetBudgetMB": 22,
-      "futureContentMB": {
-        "cinematica_30_40s": 8,
-        "fondos_y_variantes_4k": 4,
-        "texturas_materiales_2k": 3,
-        "personajes_props_enemigos": 3,
-        "audio_ambiente_musica_voz": 3,
-        "mundo_datos_misiones": 1
-      }
+ "project": "Enoc: El Archivo Prohibido",
+ "version": "1.6 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
+ "copyright": "© 2026 Héctor Valencia",
+ "status": "local v1.6 completa, sin publicar; paquetes reales en manifest-grande.json",
+ "snapshotNote": "Bytes y hashes exactos al cerrar v1.2. index.html es un solo archivo completo: fondos HD y arte v1.2 incrustados en data URI para abrir como archivo local sin canvas contaminado. assets-hd/ y assets-v12/ son la fuente para paquetes por nivel y NO se cuentan dos veces en el peso instalado.",
+ "playableNow": {
+  "path": "index.html",
+  "bytes": 8254268,
+  "sha256": "66fbe83f2026434f36f7cbade9b52661bd4e459604e5a644fbe232edbf7b878a",
+  "note": "Archivo único completo v1.6: 8 capítulos, Archivo Mundial 74, fondos HD y arte incrustados. Paquetes grandes aparte (manifest-grande.json)."
+ },
+ "alphaMethod": "Fondo negro conectado desde los bordes (canal max<=8, 4-conectado) + cierre morfológico r=9 solo donde hay color (croma>=4 o max>=10) para tapar agujeros en ropa oscura + feather por zonas: banda estrecha 5px/curva dura en ropa y pies, banda ancha 16px/curva suave solo en brillo (farol del personaje, gema del Sabio); interior alpha=255 forzado. Guardián: banda 14px uniforme (alas/humo). Limitación honesta: el bolsillo negro encerrado entre báculo y capa del personaje queda opaco (quitarlo con umbral global agujerea la túnica, probado); invisible sobre escenas oscuras.",
+ "assetsV12": {
+  "characters": [
+   {
+    "path": "assets-v12/personaje.webp",
+    "bytes": 118122,
+    "sha256": "1e087b8c0a56764c95038df8761d0f86a4e9d0dc554e5416bd45084dc8bd600c",
+    "width": 601,
+    "height": 900,
+    "mode": "RGBA",
+    "alpha": {
+     "transparent_pct": 44.0,
+     "semi_pct": 6.1,
+     "opaque_pct": 49.9,
+     "corners_alpha": [
+      0,
+      0,
+      0,
+      0
+     ]
     }
-  ],
-  "sharedPackages": [
-    {
-      "id": "core-personajes",
-      "name": "Personaje, Sabio, Guardián y textura pergamino (compartidos)",
-      "currentAssets": [
-        {
-          "path": "assets-v12/personaje.webp",
-          "bytes": 118122,
-          "sha256": "1e087b8c0a56764c95038df8761d0f86a4e9d0dc554e5416bd45084dc8bd600c",
-          "width": 601,
-          "height": 900,
-          "mode": "RGBA",
-          "alpha": {
-            "transparent_pct": 44.0,
-            "semi_pct": 6.1,
-            "opaque_pct": 49.9,
-            "corners_alpha": [
-              0,
-              0,
-              0,
-              0
-            ]
-          }
-        },
-        {
-          "path": "assets-v12/sabio.webp",
-          "bytes": 128726,
-          "sha256": "515fc55e49c72028796c261b435cdd925bc8d51dd247007c11b2dd2d546d6b69",
-          "width": 492,
-          "height": 900,
-          "mode": "RGBA",
-          "alpha": {
-            "transparent_pct": 36.7,
-            "semi_pct": 4.8,
-            "opaque_pct": 58.5,
-            "corners_alpha": [
-              0,
-              0,
-              0,
-              0
-            ]
-          }
-        },
-        {
-          "path": "assets-v12/guardian.webp",
-          "bytes": 246956,
-          "sha256": "2f63ca1cc2daf2576cf0d4dbfad5406f6414dfdd35fd63288f7efcdfe32d1cbe",
-          "width": 794,
-          "height": 1000,
-          "mode": "RGBA",
-          "alpha": {
-            "transparent_pct": 23.2,
-            "semi_pct": 8.3,
-            "opaque_pct": 68.5,
-            "corners_alpha": [
-              0,
-              0,
-              0,
-              0
-            ]
-          }
-        },
-        {
-          "path": "assets-v12/textura-pergamino.webp",
-          "bytes": 135692,
-          "sha256": "2ea9726ac7f9b45f09587a70c9d4b6467586c0ba2819ad8a29521175469f93ae",
-          "width": 640,
-          "height": 640,
-          "mode": "RGB"
-        }
-      ],
-      "currentBytes": 629496,
-      "load": "personaje+pergamino al inicio; sabio+guardián precarga en menú",
-      "targetBudgetMB": 12
-    },
-    {
-      "id": "archivo-mundial",
-      "name": "43 fichas verificadas + guía (datos ya en index.html; fuente en investigacion/)",
-      "currentBytes": 0,
-      "note": "0 extra instalado hoy: el contenido ya va dentro de index.html. investigacion/ es fuente, no se instala aparte.",
-      "targetBudgetMB": 10
-    },
-    {
-      "id": "cinematicas",
-      "name": "Intro, 5 intros de capítulo y final",
-      "currentBytes": 0,
-      "targetBudgetMB": 20,
-      "status": "por producir con calidad real; nada de relleno"
-    },
-    {
-      "id": "audio-global",
-      "name": "Música, ambiente y voces (hoy WebAudio sin archivos)",
-      "currentBytes": 0,
-      "targetBudgetMB": 18,
-      "status": "por producir; voces solo propias o con permiso"
+   },
+   {
+    "path": "assets-v12/sabio.webp",
+    "bytes": 128726,
+    "sha256": "515fc55e49c72028796c261b435cdd925bc8d51dd247007c11b2dd2d546d6b69",
+    "width": 492,
+    "height": 900,
+    "mode": "RGBA",
+    "alpha": {
+     "transparent_pct": 36.7,
+     "semi_pct": 4.8,
+     "opaque_pct": 58.5,
+     "corners_alpha": [
+      0,
+      0,
+      0,
+      0
+     ]
     }
+   },
+   {
+    "path": "assets-v12/guardian.webp",
+    "bytes": 246956,
+    "sha256": "2f63ca1cc2daf2576cf0d4dbfad5406f6414dfdd35fd63288f7efcdfe32d1cbe",
+    "width": 794,
+    "height": 1000,
+    "mode": "RGBA",
+    "alpha": {
+     "transparent_pct": 23.2,
+     "semi_pct": 8.3,
+     "opaque_pct": 68.5,
+     "corners_alpha": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
   ],
-  "totals": {
-    "v12ProcessedBytes": 1453840,
-    "assetsHdBytes": 1911502,
-    "indexSnapshotBytes": 2797382,
-    "uniqueInstalledEstimateBytes": 4737388,
-    "uniqueInstalledEstimateMB": 4737388,
-    "externalLoadEstimateBytes": 3614055,
-    "externalLoadEstimateMB": 3.61,
-    "externalLoadNote": "Estimación si los fondos salen de index.html a archivos: core sin base64 (~248713 B) + assets-hd + v1.2 procesado.",
-    "targetInstalledMB": {
-      "min": 150,
-      "max": 200,
-      "budgetPlanMB": 170,
-      "note": "Meta autorizada por Héctor solo con calidad real. Hoy NO se alcanza: estamos en ~4 MB únicos. No se infló con duplicados ni relleno."
+  "textures640": [
+   {
+    "path": "assets-v12/textura-hermon.webp",
+    "bytes": 167948,
+    "sha256": "d0be3fa3072debd22e0729b60cd9e5d2e7dd2bd19ce80c7c579ea0c5bab3e519",
+    "width": 640,
+    "height": 640,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/textura-diluvio.webp",
+    "bytes": 155668,
+    "sha256": "087574983eadb5f19410753022374ee80a3865b620985d51c5e11d76a0a015fa",
+    "width": 640,
+    "height": 640,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/textura-qumran.webp",
+    "bytes": 169680,
+    "sha256": "4e9b50da9dc299a569696a9465ed9c1f65148d57d36b3b14e65210598971bd80",
+    "width": 640,
+    "height": 640,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/textura-etiopia.webp",
+    "bytes": 173342,
+    "sha256": "08479b4c7a2cb1600ffbef9a5153fee355f327e5cafc094aebb779b85c222607",
+    "width": 640,
+    "height": 640,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/textura-observatorio.webp",
+    "bytes": 157706,
+    "sha256": "701774c3d1035ac2d9474bc2a726fd665fc3486047f7687aac630b21824e2ea2",
+    "width": 640,
+    "height": 640,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/textura-pergamino.webp",
+    "bytes": 135692,
+    "sha256": "2ea9726ac7f9b45f09587a70c9d4b6467586c0ba2819ad8a29521175469f93ae",
+    "width": 640,
+    "height": 640,
+    "mode": "RGB"
+   }
+  ],
+  "processedBytesTotal": 1453840,
+  "textureAtlasOrder3x2": "Hermón, Diluvio, Qumrán / Etiopía, Observatorio, pergamino",
+  "originalsNotInstalled": [
+   {
+    "path": "assets-v12/originales/personaje-original.webp",
+    "bytes": 335274,
+    "sha256": "e53d3fa0da4e30896f0fb6a32608c8b23d7511052a06d1ffed65f5684c0c7fe8",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/originales/sabio-original.webp",
+    "bytes": 590598,
+    "sha256": "f5306d778a70fa39fd9bc159723ab0ed6010634149152a5174e54ba61591161b",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/originales/guardian-original.webp",
+    "bytes": 774184,
+    "sha256": "216374dfeaeb7b30841fe8e7173bb8b666dd29eb00d6fc73aac2de37bea62d5d",
+    "width": 1408,
+    "height": 1760,
+    "mode": "RGB"
+   },
+   {
+    "path": "assets-v12/originales/texturas-atlas-original.webp",
+    "bytes": 1407108,
+    "sha256": "cab53087156bdbfa51ce00a3d20a583dfd1f8cb8c0c89d0691fe53f541d37ae6",
+    "width": 1920,
+    "height": 1280,
+    "mode": "RGB"
+   }
+  ],
+  "originalsNote": "Originales con nombre claro en assets-v12/originales/ (copias byte a byte de los media-generation-*). Son fuente de producción: NO se instalan ni cuentan en el peso. Los media-generation-* quedan como respaldo de generación y tampoco se empaquetan."
+ },
+ "loadPlan": {
+  "inicio": [
+   "index.html (motor, UI, Archivo Mundial, fondos HD incrustados hoy)",
+   "assets-v12/personaje.webp",
+   "assets-v12/textura-pergamino.webp"
+  ],
+  "precargaEnMenu": [
+   "assets-v12/sabio.webp",
+   "assets-v12/guardian.webp"
+  ],
+  "porNivel": "fondo HD del nivel (hoy incrustado; en carga externa desde assets-hd/) + textura v1.2 del nivel, al entrar a cada capítulo",
+  "bajoDemandaFuturo": [
+   "cinemáticas por capítulo",
+   "audio/voz por nivel",
+   "variantes 4K solo en gráficos Alto/Ultra"
+  ]
+ },
+ "packages": [
+  {
+   "id": "nivel-1-hermon",
+   "name": "Nivel 1 — Monte Hermón",
+   "dir": "paquetes/nivel-1-hermon/",
+   "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
+   "currentAssets": [
+    {
+     "path": "assets-hd/portada-hermon-1920.webp",
+     "bytes": 339304,
+     "sha256": "be62e24d62fa28016806ef6b5f477a59bb5b2d9da8355ba1de32ef98322f8768",
+     "width": 1920,
+     "height": 1080,
+     "mode": "RGB"
     },
-    "gapTo150MB_bytes": 145748778,
-    "gapTo170MB_bytes": 165748778
+    {
+     "path": "assets-v12/textura-hermon.webp",
+     "bytes": 167948,
+     "sha256": "d0be3fa3072debd22e0729b60cd9e5d2e7dd2bd19ce80c7c579ea0c5bab3e519",
+     "width": 640,
+     "height": 640,
+     "mode": "RGB"
+    }
+   ],
+   "currentBytes": 507252,
+   "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
+   "targetBudgetMB": 22,
+   "futureContentMB": {
+    "cinematica_30_40s": 8,
+    "fondos_y_variantes_4k": 4,
+    "texturas_materiales_2k": 3,
+    "personajes_props_enemigos": 3,
+    "audio_ambiente_musica_voz": 3,
+    "mundo_datos_misiones": 1
+   }
   },
-  "whatIsMissingFor150to200MB": [
+  {
+   "id": "nivel-2-diluvio",
+   "name": "Nivel 2 — El Diluvio comparado",
+   "dir": "paquetes/nivel-2-diluvio/",
+   "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
+   "currentAssets": [
     {
-      "item": "7 cinemáticas reales (intro + 5 capítulos + final, 30-60 s, 1080p AV1/H.265)",
-      "estMB": 60
+     "path": "assets-hd/nivel-diluvio-1920.webp",
+     "bytes": 342544,
+     "sha256": "d75b646796e9df4b0e2e55a9a1edbdf9108356b267222eb2c5ef405437dd440f",
+     "width": 1920,
+     "height": 1080,
+     "mode": "RGB"
     },
     {
-      "item": "5 paquetes de nivel completos: fondos/variantes 4K día-noche-clima, texturas PBR 2K, props/enemigos/NPC por nivel",
-      "estMB": 50
-    },
-    {
-      "item": "Audio real: música por nivel, ambiente, efectos y voces ES (EN después) grabadas/generadas con permiso",
-      "estMB": 33
-    },
-    {
-      "item": "Archivo Mundial con media licenciada: mapas, imágenes de fuentes con crédito, audio-guías",
-      "estMB": 10
-    },
-    {
-      "item": "Personajes compartidos en alta: variantes, animaciones/hojas de sprites, retratos de diálogo",
-      "estMB": 12
-    },
-    {
-      "item": "Mundos/datos/misiones adicionales y capítulos nuevos verificados",
-      "estMB": 5
-    },
-    {
-      "item": "TOTAL plan",
-      "estMB": 170
+     "path": "assets-v12/textura-diluvio.webp",
+     "bytes": 155668,
+     "sha256": "087574983eadb5f19410753022374ee80a3865b620985d51c5e11d76a0a015fa",
+     "width": 640,
+     "height": 640,
+     "mode": "RGB"
     }
-  ],
-  "antiFillerRule": "Sin duplicados ni relleno: originales, media-generation-* y fuentes no se instalan; cada MB futuro debe ser arte, cinemática, textura, audio, mundo o contenido verificable, medido en este manifest.",
-  "downloadNoticeFuture": "Descarga grande: se recomienda Wi-Fi. Carga por nivel para jugar sin esperar todo el juego.",
-  "installedEstimateNowBytes": 4737388,
-  "installedEstimateNowNote": "~4.74 MB. Lejos de 150-200 MB; sin inflar. Ver plan de producción real en paquetes/README.md.",
-  "qa": {
-    "botonesToqueReal": "266/266 PASS vertical 360x800 y horizontal 800x360 (pruebas/qa-botones-v12-registro.md)",
-    "funcional": "24/24 PASS, 5 niveles, quiz, victoria, gráficos, Archivo 44, caso, tarjeta, foto, consola limpia (pruebas/qa-v12-resultados.json)"
+   ],
+   "currentBytes": 498212,
+   "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
+   "targetBudgetMB": 22,
+   "futureContentMB": {
+    "cinematica_30_40s": 8,
+    "fondos_y_variantes_4k": 4,
+    "texturas_materiales_2k": 3,
+    "personajes_props_enemigos": 3,
+    "audio_ambiente_musica_voz": 3,
+    "mundo_datos_misiones": 1
+   }
+  },
+  {
+   "id": "nivel-3-qumran",
+   "name": "Nivel 3 — Cuevas de Qumrán",
+   "dir": "paquetes/nivel-3-qumran/",
+   "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
+   "currentAssets": [
+    {
+     "path": "assets-hd/nivel-qumran-1920.webp",
+     "bytes": 327660,
+     "sha256": "a61fae122112f4230efed1fa4dd24a514e2004174e5be66bb3fc5c6c772852b7",
+     "width": 1920,
+     "height": 1080,
+     "mode": "RGB"
+    },
+    {
+     "path": "assets-v12/textura-qumran.webp",
+     "bytes": 169680,
+     "sha256": "4e9b50da9dc299a569696a9465ed9c1f65148d57d36b3b14e65210598971bd80",
+     "width": 640,
+     "height": 640,
+     "mode": "RGB"
+    }
+   ],
+   "currentBytes": 497340,
+   "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
+   "targetBudgetMB": 22,
+   "futureContentMB": {
+    "cinematica_30_40s": 8,
+    "fondos_y_variantes_4k": 4,
+    "texturas_materiales_2k": 3,
+    "personajes_props_enemigos": 3,
+    "audio_ambiente_musica_voz": 3,
+    "mundo_datos_misiones": 1
+   }
+  },
+  {
+   "id": "nivel-4-etiopia",
+   "name": "Nivel 4 — El canon de Etiopía",
+   "dir": "paquetes/nivel-4-etiopia/",
+   "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
+   "currentAssets": [
+    {
+     "path": "assets-hd/nivel-etiopia-1920.webp",
+     "bytes": 466848,
+     "sha256": "bf2c2317df3a4ba639813807a2913a948514670499603d80f8ad8fd515394c5a",
+     "width": 1920,
+     "height": 1080,
+     "mode": "RGB"
+    },
+    {
+     "path": "assets-v12/textura-etiopia.webp",
+     "bytes": 173342,
+     "sha256": "08479b4c7a2cb1600ffbef9a5153fee355f327e5cafc094aebb779b85c222607",
+     "width": 640,
+     "height": 640,
+     "mode": "RGB"
+    }
+   ],
+   "currentBytes": 640190,
+   "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
+   "targetBudgetMB": 22,
+   "futureContentMB": {
+    "cinematica_30_40s": 8,
+    "fondos_y_variantes_4k": 4,
+    "texturas_materiales_2k": 3,
+    "personajes_props_enemigos": 3,
+    "audio_ambiente_musica_voz": 3,
+    "mundo_datos_misiones": 1
+   }
+  },
+  {
+   "id": "nivel-5-observatorio",
+   "name": "Nivel 5 — Planeta X y las eras",
+   "dir": "paquetes/nivel-5-observatorio/",
+   "load": "al entrar al nivel (precarga opcional del siguiente nivel en Wi-Fi)",
+   "currentAssets": [
+    {
+     "path": "assets-hd/nivel-observatorio-1920.webp",
+     "bytes": 435146,
+     "sha256": "da51af7f050fbee6d2575cf6e4e2dc487eb25f1dbd95dfc9fb43af43428b1b0e",
+     "width": 1920,
+     "height": 1080,
+     "mode": "RGB"
+    },
+    {
+     "path": "assets-v12/textura-observatorio.webp",
+     "bytes": 157706,
+     "sha256": "701774c3d1035ac2d9474bc2a726fd665fc3486047f7687aac630b21824e2ea2",
+     "width": 640,
+     "height": 640,
+     "mode": "RGB"
+    }
+   ],
+   "currentBytes": 592852,
+   "note": "El fondo HD hoy ya va incrustado en index.html; en carga externa se sirve desde assets-hd/ sin duplicar. La textura v1.2 es nueva.",
+   "targetBudgetMB": 22,
+   "futureContentMB": {
+    "cinematica_30_40s": 8,
+    "fondos_y_variantes_4k": 4,
+    "texturas_materiales_2k": 3,
+    "personajes_props_enemigos": 3,
+    "audio_ambiente_musica_voz": 3,
+    "mundo_datos_misiones": 1
+   }
   }
+ ],
+ "sharedPackages": [
+  {
+   "id": "core-personajes",
+   "name": "Personaje, Sabio, Guardián y textura pergamino (compartidos)",
+   "currentAssets": [
+    {
+     "path": "assets-v12/personaje.webp",
+     "bytes": 118122,
+     "sha256": "1e087b8c0a56764c95038df8761d0f86a4e9d0dc554e5416bd45084dc8bd600c",
+     "width": 601,
+     "height": 900,
+     "mode": "RGBA",
+     "alpha": {
+      "transparent_pct": 44.0,
+      "semi_pct": 6.1,
+      "opaque_pct": 49.9,
+      "corners_alpha": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "assets-v12/sabio.webp",
+     "bytes": 128726,
+     "sha256": "515fc55e49c72028796c261b435cdd925bc8d51dd247007c11b2dd2d546d6b69",
+     "width": 492,
+     "height": 900,
+     "mode": "RGBA",
+     "alpha": {
+      "transparent_pct": 36.7,
+      "semi_pct": 4.8,
+      "opaque_pct": 58.5,
+      "corners_alpha": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "assets-v12/guardian.webp",
+     "bytes": 246956,
+     "sha256": "2f63ca1cc2daf2576cf0d4dbfad5406f6414dfdd35fd63288f7efcdfe32d1cbe",
+     "width": 794,
+     "height": 1000,
+     "mode": "RGBA",
+     "alpha": {
+      "transparent_pct": 23.2,
+      "semi_pct": 8.3,
+      "opaque_pct": 68.5,
+      "corners_alpha": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "path": "assets-v12/textura-pergamino.webp",
+     "bytes": 135692,
+     "sha256": "2ea9726ac7f9b45f09587a70c9d4b6467586c0ba2819ad8a29521175469f93ae",
+     "width": 640,
+     "height": 640,
+     "mode": "RGB"
+    }
+   ],
+   "currentBytes": 629496,
+   "load": "personaje+pergamino al inicio; sabio+guardián precarga en menú",
+   "targetBudgetMB": 12
+  },
+  {
+   "id": "archivo-mundial",
+   "name": "43 fichas verificadas + guía (datos ya en index.html; fuente en investigacion/)",
+   "currentBytes": 0,
+   "note": "0 extra instalado hoy: el contenido ya va dentro de index.html. investigacion/ es fuente, no se instala aparte.",
+   "targetBudgetMB": 10
+  },
+  {
+   "id": "cinematicas",
+   "name": "Intro, 5 intros de capítulo y final",
+   "currentBytes": 0,
+   "targetBudgetMB": 20,
+   "status": "por producir con calidad real; nada de relleno"
+  },
+  {
+   "id": "audio-global",
+   "name": "Música, ambiente y voces (hoy WebAudio sin archivos)",
+   "currentBytes": 0,
+   "targetBudgetMB": 18,
+   "status": "por producir; voces solo propias o con permiso"
+  }
+ ],
+ "totals": {
+  "v12ProcessedBytes": 1453840,
+  "assetsHdBytes": 1911502,
+  "indexSnapshotBytes": 2797382,
+  "uniqueInstalledEstimateBytes": 4737388,
+  "uniqueInstalledEstimateMB": 4737388,
+  "externalLoadEstimateBytes": 3614055,
+  "externalLoadEstimateMB": 3.61,
+  "externalLoadNote": "Estimación si los fondos salen de index.html a archivos: core sin base64 (~248713 B) + assets-hd + v1.2 procesado.",
+  "targetInstalledMB": {
+   "min": 150,
+   "max": 200,
+   "budgetPlanMB": 170,
+   "note": "Meta autorizada por Héctor solo con calidad real. Hoy NO se alcanza: estamos en ~4 MB únicos. No se infló con duplicados ni relleno."
+  },
+  "gapTo150MB_bytes": 145748778,
+  "gapTo170MB_bytes": 165748778
+ },
+ "whatIsMissingFor150to200MB": [
+  {
+   "item": "7 cinemáticas reales (intro + 5 capítulos + final, 30-60 s, 1080p AV1/H.265)",
+   "estMB": 60
+  },
+  {
+   "item": "5 paquetes de nivel completos: fondos/variantes 4K día-noche-clima, texturas PBR 2K, props/enemigos/NPC por nivel",
+   "estMB": 50
+  },
+  {
+   "item": "Audio real: música por nivel, ambiente, efectos y voces ES (EN después) grabadas/generadas con permiso",
+   "estMB": 33
+  },
+  {
+   "item": "Archivo Mundial con media licenciada: mapas, imágenes de fuentes con crédito, audio-guías",
+   "estMB": 10
+  },
+  {
+   "item": "Personajes compartidos en alta: variantes, animaciones/hojas de sprites, retratos de diálogo",
+   "estMB": 12
+  },
+  {
+   "item": "Mundos/datos/misiones adicionales y capítulos nuevos verificados",
+   "estMB": 5
+  },
+  {
+   "item": "TOTAL plan",
+   "estMB": 170
+  }
+ ],
+ "antiFillerRule": "Sin duplicados ni relleno: originales, media-generation-* y fuentes no se instalan; cada MB futuro debe ser arte, cinemática, textura, audio, mundo o contenido verificable, medido en este manifest.",
+ "downloadNoticeFuture": "Descarga grande: se recomienda Wi-Fi. Carga por nivel para jugar sin esperar todo el juego.",
+ "installedEstimateNowBytes": 4737388,
+ "installedEstimateNowNote": "~4.74 MB. Lejos de 150-200 MB; sin inflar. Ver plan de producción real en paquetes/README.md.",
+ "qa": {
+  "botonesToqueReal": "266/266 PASS vertical 360x800 y horizontal 800x360 (pruebas/qa-botones-v12-registro.md)",
+  "funcional": "24/24 PASS, 5 niveles, quiz, victoria, gráficos, Archivo 44, caso, tarjeta, foto, consola limpia (pruebas/qa-v12-resultados.json)"
+ },
+ "v16Grande": {
+  "totalPaquetesBytes": 427541278,
+  "paquetes": [
+   {
+    "id": "nivel1",
+    "nombre": "Monte Hermón",
+    "bytes": 37792820,
+    "archivos": [
+     {
+      "archivo": "nivel1-hermon-cinematica.mp4",
+      "bytes": 30035819,
+      "sha256": "40615152994e433daef4f44a30d678c91f3e2d257f9e981411a75fa648701261"
+     },
+     {
+      "archivo": "nivel1-hermon-banda-sonora.m4a",
+      "bytes": 5073681,
+      "sha256": "60bce03908802f09b2ba41878dfcbc5cd380e0cace3119ea4ee6da4042be2cb3"
+     },
+     {
+      "archivo": "nivel1-hermon-fondo-4k.webp",
+      "bytes": 1738130,
+      "sha256": "135963fcaf88daab2a1cc2cc1d0d5dbe6c58a595c6358c186b9615769389eb30"
+     },
+     {
+      "archivo": "nivel1-hermon-textura-2k.webp",
+      "bytes": 945190,
+      "sha256": "460f378bb31bc8566d75674620a8f6bcbe70fc08f135cf298452cfe110c8ca9b"
+     }
+    ]
+   },
+   {
+    "id": "nivel2",
+    "nombre": "El Diluvio comparado",
+    "bytes": 35946891,
+    "archivos": [
+     {
+      "archivo": "nivel2-diluvio-cinematica.mp4",
+      "bytes": 28274902,
+      "sha256": "35f71acce059654d4aa9174e6fa3fa9fd0525b9eb867f0bd304041b8d1ee59fd"
+     },
+     {
+      "archivo": "nivel2-diluvio-banda-sonora.m4a",
+      "bytes": 5074789,
+      "sha256": "a78dd91b5745f278f2a4783c8bed5f2f9b7dd67ba3af77aaa8b78e138af31d6b"
+     },
+     {
+      "archivo": "nivel2-diluvio-fondo-4k.webp",
+      "bytes": 1739802,
+      "sha256": "38cd9f702ccbaa1e1172333298a67225201460fc8cc799a0a53d6d95fee42d98"
+     },
+     {
+      "archivo": "nivel2-diluvio-textura-2k.webp",
+      "bytes": 857398,
+      "sha256": "8607844bc635e6372002bb6317d736636626c8b227e64df594d661f3e86ee785"
+     }
+    ]
+   },
+   {
+    "id": "nivel3",
+    "nombre": "Cuevas de Qumrán",
+    "bytes": 37581627,
+    "archivos": [
+     {
+      "archivo": "nivel3-qumran-cinematica.mp4",
+      "bytes": 29842995,
+      "sha256": "739a1b163f190f876f7eb18420bccd68fe5df21d2f7c5aebae6b3f72fc1b771d"
+     },
+     {
+      "archivo": "nivel3-qumran-banda-sonora.m4a",
+      "bytes": 5073168,
+      "sha256": "4eff33e82c8d24fe9b22a9c9a7625cf4107ac2c48de974fd4a02e3c013b5b43b"
+     },
+     {
+      "archivo": "nivel3-qumran-fondo-4k.webp",
+      "bytes": 1696034,
+      "sha256": "0e79b642eea5ede017b5c4e6373df75bb42c35fc4bcd74dbfbaee2f9a0148ed9"
+     },
+     {
+      "archivo": "nivel3-qumran-textura-2k.webp",
+      "bytes": 969430,
+      "sha256": "d86d9dd308110aad683d320ba5d7f2042f87ecdade269b81c1ad5f9f1272568a"
+     }
+    ]
+   },
+   {
+    "id": "nivel4",
+    "nombre": "El canon de Etiopía",
+    "bytes": 38705040,
+    "archivos": [
+     {
+      "archivo": "nivel4-etiopia-cinematica.mp4",
+      "bytes": 30473495,
+      "sha256": "96c075c8122188b85546deb6982f7adc1ffc1b73db04c4235a704bc051670ce2"
+     },
+     {
+      "archivo": "nivel4-etiopia-banda-sonora.m4a",
+      "bytes": 5070601,
+      "sha256": "915d8b8a17dfab91a50158152935c01d82b1d07dd501c027d0b28f60a7b0342a"
+     },
+     {
+      "archivo": "nivel4-etiopia-fondo-4k.webp",
+      "bytes": 2174702,
+      "sha256": "97d34e1e9011322722989719d5301708c82a2701fc1c18123d5c9ab75c447e14"
+     },
+     {
+      "archivo": "nivel4-etiopia-textura-2k.webp",
+      "bytes": 986242,
+      "sha256": "d5905b8433a2673ba37515439a86fc6448e9cffe33c5c4e083ea8a7237d35f53"
+     }
+    ]
+   },
+   {
+    "id": "nivel5",
+    "nombre": "Planeta X y las eras",
+    "bytes": 39164017,
+    "archivos": [
+     {
+      "archivo": "nivel5-observatorio-cinematica.mp4",
+      "bytes": 31111041,
+      "sha256": "8d35155a0c0b03e4eb856b30fa08aad2fe7b4d5a29207d6db0ec350a6a5525c7"
+     },
+     {
+      "archivo": "nivel5-observatorio-banda-sonora.m4a",
+      "bytes": 5072928,
+      "sha256": "d7fc7267bd3a5f2d6b978e29f4dd3fc4f93d6b352f42b3e2b64cfdfc86ff7bf6"
+     },
+     {
+      "archivo": "nivel5-observatorio-fondo-4k.webp",
+      "bytes": 2112166,
+      "sha256": "a5370cf201f843cbffb388f7ecfdf7ab86b71ae8bf2f6ae7cca4d348dbc99b5c"
+     },
+     {
+      "archivo": "nivel5-observatorio-textura-2k.webp",
+      "bytes": 867882,
+      "sha256": "82303319616b061abaa3ab8c06c719a56e9dcfaebf464c09babfc0e374c608eb"
+     }
+    ]
+   },
+   {
+    "id": "nivel6",
+    "nombre": "El Libro de las Luminarias",
+    "bytes": 37376041,
+    "archivos": [
+     {
+      "archivo": "nivel6-luminarias-cinematica.mp4",
+      "bytes": 28507810,
+      "sha256": "39b58861cf04e2d305b69bda4db2b80edac1693d73e1de4fcb0a7aa19a460343"
+     },
+     {
+      "archivo": "nivel6-luminarias-banda-sonora.m4a",
+      "bytes": 5792245,
+      "sha256": "27a30ecdc6288212138f2b5ac237882770b3cddec566f447b7a2a5c4258750e4"
+     },
+     {
+      "archivo": "nivel6-luminarias-fondo-4k.webp",
+      "bytes": 1621374,
+      "sha256": "0ebe7664c570e157022c4bda7181cd07b22447e3904be279c19085ab015f6eb4"
+     },
+     {
+      "archivo": "nivel6-luminarias-textura-2k.webp",
+      "bytes": 1454612,
+      "sha256": "eb7eb3a81569162622d7ba8cd9384d6cad67fb1d94f6e52088d1fcb6991fee54"
+     }
+    ]
+   },
+   {
+    "id": "nivel7",
+    "nombre": "El Libro de las Parábolas",
+    "bytes": 28955721,
+    "archivos": [
+     {
+      "archivo": "nivel7-parabolas-cinematica.mp4",
+      "bytes": 20825886,
+      "sha256": "a634bbc12668e1f0824194855e97cc4902c3c733a14cc951f632c36deee24782"
+     },
+     {
+      "archivo": "nivel7-parabolas-banda-sonora.m4a",
+      "bytes": 5792305,
+      "sha256": "0971013ab3935f4d096155eeb1a6af83b9af240065779db06e2d2663991dc797"
+     },
+     {
+      "archivo": "nivel7-parabolas-fondo-4k.webp",
+      "bytes": 1122510,
+      "sha256": "df55ebc56d6deb2dcfb6f80e7e5a1d1a242395f47e801916bd0761e9e09cde8b"
+     },
+     {
+      "archivo": "nivel7-parabolas-textura-2k.webp",
+      "bytes": 1215020,
+      "sha256": "78c85379e9f6cbfb262dd8d6427a8687e4fd286e3dafd8cd1648733fea4affff"
+     }
+    ]
+   },
+   {
+    "id": "nivel8",
+    "nombre": "El Libro de los Sueños",
+    "bytes": 40090564,
+    "archivos": [
+     {
+      "archivo": "nivel8-suenos-cinematica.mp4",
+      "bytes": 30860024,
+      "sha256": "58830c8d225d1b43f07734cc92253f9f2e7c82824dccda2bf7b02efb9d2d95be"
+     },
+     {
+      "archivo": "nivel8-suenos-banda-sonora.m4a",
+      "bytes": 5793222,
+      "sha256": "423b5feb96c28b8e10f4ffdfd0755931db0fef1c282857d7218e7925c57d6873"
+     },
+     {
+      "archivo": "nivel8-suenos-fondo-4k.webp",
+      "bytes": 1994226,
+      "sha256": "6a27dadf33ce87e207a4cd374e9b77800afe187f2838057fa9e5e748bafb5221"
+     },
+     {
+      "archivo": "nivel8-suenos-textura-2k.webp",
+      "bytes": 1443092,
+      "sha256": "22d2bda9fab52d4ead31bad2789f81d5c07ab91fb37b853e951679d81b33204d"
+     }
+    ]
+   },
+   {
+    "id": "arte-hd",
+    "nombre": "Arte HD compartido",
+    "bytes": 2241334,
+    "archivos": [
+     {
+      "archivo": "personaje-hd.webp",
+      "bytes": 261566,
+      "sha256": "0e892924c358d9924bb81fb3cfbdf7c6fb53f74c8007aa5db6edf50f39c939cc"
+     },
+     {
+      "archivo": "sabio-hd.webp",
+      "bytes": 505196,
+      "sha256": "0a116e554c42497958ba5c45f21ec94bece4940421f513eea7c1ecab6b7fde1a"
+     },
+     {
+      "archivo": "guardian-hd.webp",
+      "bytes": 685216,
+      "sha256": "0f17e73110fa8920fefcca7977e9763d293c48245f6126240319b9605f830e05"
+     },
+     {
+      "archivo": "pergamino-2k.webp",
+      "bytes": 789356,
+      "sha256": "4eb924d836e176abf02ff1dee401ad1335b25797d56942b9d9438836d9962f70"
+     }
+    ]
+   },
+   {
+    "id": "museo",
+    "nombre": "Museo del Archivo (sin pérdida + carteles)",
+    "bytes": 129687223,
+    "archivos": [
+     {
+      "archivo": "cartel-capitulo1-hermon.png",
+      "bytes": 1435338,
+      "sha256": "0cc65e1fa85b6781a16d13c20063ac064510bebc2814f74b713c7525ab38f832"
+     },
+     {
+      "archivo": "cartel-capitulo2-diluvio.png",
+      "bytes": 1391615,
+      "sha256": "112277823bb720e83a16ea8d725626a4a9819c8fece20ee8c3593b7e12c6410f"
+     },
+     {
+      "archivo": "cartel-capitulo3-qumran.png",
+      "bytes": 1411140,
+      "sha256": "04630c62bafa8eb0f278d5d24f40a667d6623db7b12e947584e0e938f0ae9db7"
+     },
+     {
+      "archivo": "cartel-capitulo4-etiopia.png",
+      "bytes": 1538969,
+      "sha256": "caf2880e9e72d0f772bf36ae9317e32cc13d7d413cd7244fd96dd981f2fcd12b"
+     },
+     {
+      "archivo": "cartel-capitulo5-observatorio.png",
+      "bytes": 1543621,
+      "sha256": "bb3655de61d1119f99e5aad5869dea0a221301a8c4a9f04d0e4444a0bfdd2c95"
+     },
+     {
+      "archivo": "cartel-capitulo6-luminarias.png",
+      "bytes": 1424025,
+      "sha256": "3ab09debb240af3e0c40ab1a2e022709419be0fc90e5769a4c784defc7b14736"
+     },
+     {
+      "archivo": "cartel-capitulo7-parabolas.png",
+      "bytes": 1153652,
+      "sha256": "ee190109bcedce0b1b551188929f3b59704d6e781d9019cf8ff27eacc627c996"
+     },
+     {
+      "archivo": "nivel1-hermon-banda-sonora.flac",
+      "bytes": 16797612,
+      "sha256": "76f2af6278cb914e35d9a47740f809e92b567990113f7330f8299256ed557df8"
+     },
+     {
+      "archivo": "nivel2-diluvio-banda-sonora.flac",
+      "bytes": 21946552,
+      "sha256": "c3404e28348172dfa2466a7b0d7640f789c2f6ebdb1d55a0b4f1454e00f32537"
+     },
+     {
+      "archivo": "nivel3-qumran-banda-sonora.flac",
+      "bytes": 12306106,
+      "sha256": "2f25cdf900d17cb81083b3c29a622d76d9ab421ef27385a8c4e3480e2c33c7c9"
+     },
+     {
+      "archivo": "nivel4-etiopia-banda-sonora.flac",
+      "bytes": 12789884,
+      "sha256": "fc6683e20bc83bb9de83b61db6e81f1aa026876039c2c454aee3b026bea82751"
+     },
+     {
+      "archivo": "nivel5-observatorio-banda-sonora.flac",
+      "bytes": 7881241,
+      "sha256": "8ed991bb70c1982133e717124c6429f839889adfb72f00aa8ea4cd32d3864e7d"
+     },
+     {
+      "archivo": "nivel6-luminarias-banda-sonora.flac",
+      "bytes": 14613436,
+      "sha256": "6c5f0a299118d986f1d3c5294b0ec58c0f3abe44202a6507f594e662775115a1"
+     },
+     {
+      "archivo": "nivel7-parabolas-banda-sonora.flac",
+      "bytes": 14261900,
+      "sha256": "10ffe7f706498fcf91efcfffde185fb9f89bd7e767e8b4adf202c2c92b5a71c5"
+     },
+     {
+      "archivo": "cartel-capitulo8-suenos.png",
+      "bytes": 1602852,
+      "sha256": "a05bfcce8208277e6b0d0cf9cdeebf3489243acdf3a19675ce160a3bfaf2393c"
+     },
+     {
+      "archivo": "nivel8-suenos-banda-sonora.flac",
+      "bytes": 17589280,
+      "sha256": "359e0628986ac45c0a90ebf9f7c62f35d222530f73996bacefb7a6e0b24321fe"
+     }
+    ]
+   }
+  ]
+ }
 }

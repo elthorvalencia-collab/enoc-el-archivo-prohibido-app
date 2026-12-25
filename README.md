@@ -1,4 +1,49 @@
-# Enoc: El Archivo Prohibido — v1.5 GRANDE
+# Enoc: El Archivo Prohibido — v1.6 GRANDE
+
+**© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
+
+> **No te creas el rumor. Abre el archivo y compruébalo jugando.**
+
+## Qué cambió en v1.6 GRANDE (capítulo 8 · Sueños)
+
+- **Capítulo 8 jugable «El Libro de los Sueños»** (1 Enoc 83-90,
+  Apocalipsis Animal): pradera del toro blanco, redil de las ovejas,
+  colina de los lobos y terraza del juicio, Sabio, 4 guardianes y jefe
+  «Lobo del Apocalipsis Animal», 5 fragmentos, 2 mecanismos («Cayado
+  del toro blanco» y «Rueda del juicio de las ovejas»), tablillas,
+  quiz honesto (la datación macabea está en debate: la ficha de Bryn
+  Mawr Classical Review recoge la propuesta de situar la Visión de las
+  Aves en la revuelta contra Roma), reliquia «Pergamino de los
+  Sueños» ligada a la ficha real 4Q205-207 (University of Northern
+  Iowa) y «Sello de los Sueños» en el Pasaporte. Guardado compatible:
+  quien terminó el nivel 7 en v1.5 entra al 8 sin repetir, con sellos
+  y récords intactos.
+- **Archivo Mundial 74 tarjetas** (73 fuentes verificadas + guía): 10
+  fichas nuevas (Libro de los Sueños en CCEL, debate de datación BMCR,
+  4Q205-207 y 4Q204, manuscrito etíope British Library EAP286, Daniel
+  en Oxford y USCCB, y desclasificados CIA CREST, NARA Blue Book y
+  NSA FOIA), cada una con qué prueba y qué NO prueba. Desclasificado
+  no significa verdadero; Nibiru sigue sin base y el Planeta Nueve es
+  una hipótesis lejana.
+- **🧙 Pregúntale al Sabio**: preguntas guiadas con botones; cada
+  respuesta se construye solo desde las fichas del Archivo Mundial,
+  citando etiqueta e institución, sin inventar.
+- **🏛️ Museo del Archivo**: carteles de los 8 capítulos a pantalla
+  completa y banda sonora por capítulo (FLAC sin pérdida si el
+  paquete Museo está instalado o dentro del APK GRANDE; si no, la m4a
+  del paquete del capítulo; aviso claro si falta descargar).
+- **🏁 Ruta completa**: maratón amable que encadena los capítulos ya
+  sellados con cronómetro total y récord local, sin castigo.
+- **Paquetes 427.541.278 bytes** (8 niveles + Museo + arte HD):
+  paquete nivel 8 = 40.090.564 B y extra Museo = 19.192.132 B
+  (cartel 8 + banda FLAC 8). Cinemáticas 1080p 60 s, banda sonora
+  original 3:00 y arte 4K por nivel; arte IA etiquetado recreación,
+  no evidencia. APK ligero 7.423.397 B y APK GRANDE 434.981.000 B,
+  versionCode 16 / versionName 1.6, misma llave fija fuera del repo.
+- Intro oficial Héctor Valencia v22.4 intacta. Gratis en prueba.
+  QA v1.6 84/84 PASS (toque real 360×800 y 800×360, consola limpia).
+
+## Historial v1.5 GRANDE
 
 **© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
 

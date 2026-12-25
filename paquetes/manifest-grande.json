@@ -1,8 +1,8 @@
 {
  "project": "Enoc: El Archivo Prohibido",
- "version": "1.5 GRANDE",
+ "version": "1.6 GRANDE",
  "copyright": "© 2026 Héctor Valencia",
- "nota": "Paquetes reales sin relleno: 7 cinemáticas 1080p 60 s, banda sonora 3:00, arte HD/4K y Museo del Archivo (7 bandas FLAC sin pérdida + 7 carteles de capítulo). Arte IA = recreación artística, no evidencia. Las cinemáticas viajan en el repo en partes .part0/.part1 (16.000.000 B) y se reensamblan en GitHub Actions.",
+ "nota": "Paquetes reales sin relleno: 8 cinemáticas 1080p 60 s, banda sonora 3:00, arte HD/4K y Museo del Archivo (8 bandas FLAC sin pérdida + 8 carteles de capítulo). Arte IA = recreación artística, no evidencia. Las cinemáticas viajan en el repo en partes .part0/.part1 (16.000.000 B) y se reensamblan en GitHub Actions.",
  "paquetes": [
   {
    "id": "nivel1",
@@ -229,6 +229,38 @@
    ]
   },
   {
+   "id": "nivel8",
+   "nombre": "El Libro de los Sueños",
+   "etiqueta": "historia",
+   "archivos": [
+    {
+     "archivo": "nivel8-suenos-cinematica.mp4",
+     "contenido": "Cinemática 1080p · 60 s",
+     "bytes": 30860024,
+     "sha256": "58830c8d225d1b43f07734cc92253f9f2e7c82824dccda2bf7b02efb9d2d95be"
+    },
+    {
+     "archivo": "nivel8-suenos-banda-sonora.m4a",
+     "contenido": "Banda sonora · 3:00",
+     "bytes": 5793222,
+     "sha256": "423b5feb96c28b8e10f4ffdfd0755931db0fef1c282857d7218e7925c57d6873"
+    },
+    {
+     "archivo": "nivel8-suenos-fondo-4k.webp",
+     "contenido": "Fondo 4K",
+     "bytes": 1994226,
+     "sha256": "6a27dadf33ce87e207a4cd374e9b77800afe187f2838057fa9e5e748bafb5221"
+    },
+    {
+     "archivo": "nivel8-suenos-textura-2k.webp",
+     "contenido": "Textura 2K",
+     "bytes": 1443092,
+     "sha256": "22d2bda9fab52d4ead31bad2789f81d5c07ab91fb37b853e951679d81b33204d"
+    }
+   ],
+   "bytes": 40090564
+  },
+  {
    "id": "arte-hd",
    "nombre": "Arte HD compartido",
    "etiqueta": "historia",
@@ -264,7 +296,7 @@
    "id": "museo",
    "nombre": "Museo del Archivo (sin pérdida + carteles)",
    "etiqueta": "historia",
-   "bytes": 110495091,
+   "bytes": 129687223,
    "archivos": [
     {
      "archivo": "cartel-capitulo1-hermon.png",
@@ -349,9 +381,21 @@
      "contenido": "Banda sonora sin pérdida FLAC · 3:00",
      "bytes": 14261900,
      "sha256": "10ffe7f706498fcf91efcfffde185fb9f89bd7e767e8b4adf202c2c92b5a71c5"
+    },
+    {
+     "archivo": "cartel-capitulo8-suenos.png",
+     "contenido": "Cartel de capítulo 1080×1350",
+     "bytes": 1602852,
+     "sha256": "a05bfcce8208277e6b0d0cf9cdeebf3489243acdf3a19675ce160a3bfaf2393c"
+    },
+    {
+     "archivo": "nivel8-suenos-banda-sonora.flac",
+     "contenido": "Banda sonora sin pérdida FLAC · 3:00",
+     "bytes": 17589280,
+     "sha256": "359e0628986ac45c0a90ebf9f7c62f35d222530f73996bacefb7a6e0b24321fe"
     }
    ]
   }
  ],
- "totalPaquetesBytes": 368258582
+ "totalPaquetesBytes": 427541278
 }

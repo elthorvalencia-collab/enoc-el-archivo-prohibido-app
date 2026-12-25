@@ -1,7 +1,7 @@
 # Enoc: El Archivo Prohibido — Fuentes verificadas
 
 **Fecha de consulta:** 2026-12-24  
-**Fichas verificadas:** 63  
+**Fichas verificadas:** 73  
 **Uso:** expediente para integrar en la app. No es el texto de la app ni una publicación.
 
 ## Método
@@ -59,8 +59,8 @@
 
 ## Resumen del expediente
 
-- Por categoría: Enoc y manuscritos: 8, Mesopotamia y diluvio: 7, Ciencia de eras: 8, Civilizaciones y colapsos: 7, Archivos públicos y desclasificados: 8, Acceso abierto: 5
-- Por etiqueta: HISTORIA: 17, FE: 2, CIENCIA: 15, TEORÍA SIN PRUEBA: 1, DOCUMENTO DESCLASIFICADO: 8
+- Por categoría: Enoc y manuscritos: 8, Mesopotamia y diluvio: 7, Ciencia de eras: 8, Civilizaciones y colapsos: 7, Archivos públicos y desclasificados: 13, Acceso abierto: 5, El Libro de las Luminarias: 10, El Libro de las Parábolas y el juicio: 8, El Libro de los Sueños y el Apocalipsis Animal: 7
+- Por etiqueta: HISTORIA: 37, FE: 4, CIENCIA: 18, TEORÍA SIN PRUEBA: 1, DOCUMENTO DESCLASIFICADO: 13
 
 ## Fichas verificadas
 
@@ -815,3 +815,38 @@ Integradas al Archivo Mundial (53 fichas + guía = 54 tarjetas). URLs limpias de
 - **[DOCUMENTO DESCLASIFICADO] Rendlesham 1980 en los archivos ovni británicos (DEFE 24/1948)** — The National Archives, Reino Unido; archivos del Ministry of Defence. https://www.nationalarchives.gov.uk/documents/aug-2009-highlights-guide.pdf
   - Prueba: Que hubo reportes, un memorando oficial de Halt, expediente del Ministerio de Defensa y años de correspondencia, hoy consultables en el archivo nacional.
   - No prueba: No prueba un aterrizaje extraterrestre ni marcas o radiación verificadas como de una nave; archivar y liberar un expediente no confirma la afirmación que contiene.
+
+## Fichas v1.6 — El Libro de los Sueños y desclasificados (2026-12-24)
+
+Integradas al Archivo Mundial (73 fichas + guía = 74 tarjetas). Mismo esquema de 13 campos que las fichas v1.5; 0 URLs duplicadas contra las 63 anteriores.
+
+- **[HISTORIA] Las Visiones del Sueño (1 Enoc 83-90) en la traducción de R. H. Charles** — Christian Classics Ethereal Library (CCEL); edición de R. H. Charles, Oxford Clarendon Press. https://www.ccel.org/ccel/charles/otpseudepig/enoch/ENOCH_4.HTM
+  - Prueba: Que el Libro de los Sueños existe como bloque 83-90 con dos visiones: la del diluvio (83-84) y la de los animales (85-90), y cuál es su contenido narrativo.
+  - No prueba: No prueba que Enoc histórico escribiera esto ni que los animales sean hechos literales: es literatura apocalíptica simbólica, y la traducción de Charles es una versión, no el original arameo.
+- **[HISTORIA] El debate actual: ¿el Apocalipsis Animal es macabeo o de la revuelta contra Roma?** — Bryn Mawr Classical Review, Bryn Mawr College. https://bmcr.brynmawr.edu/2024/2024.08.02/
+  - Prueba: Que la datación del Apocalipsis Animal está en debate académico real y que la presencia o ausencia en Qumrán es una pieza clave de ese debate.
+  - No prueba: No prueba que Dugan tenga razón ni que el consenso macabeo quede refutado: es una propuesta discutida, y ninguna de las dos fechas convierte la alegoría en crónica literal.
+- **[HISTORIA] Once manuscritos arameos de 1 Enoc en Qumrán, entre ellos 4Q205, 4Q206 y 4Q207** — University of Northern Iowa — UNI ScholarWorks; The Qumran Chronicle. https://scholarworks.uni.edu/cgi/viewcontent.cgi?article=6532&context=facpub
+  - Prueba: Que 4Q205, 4Q206 y 4Q207 son manuscritos arameos reales y catalogados de 1 Enoc procedentes de Qumrán, dentro de un conjunto de once.
+  - No prueba: No prueba que esos fragmentos conserven completo el Libro de los Sueños ni que la forma etiópica de 108 capítulos ya existiera así en Qumrán: son fragmentos y la compilación siguió cambiando.
+- **[HISTORIA] Un Enoc etíope en papel, siglos XIX-XX, con notas en amárico (EAP286/1/1/102)** — British Library — Endangered Archives Programme; original en Institute of Ethiopian Studies, University of Addis Ababa. https://eap.bl.uk/archive-file/EAP286-1-1-102
+  - Prueba: Que la tradición etiópica de copiar Enoc siguió viva hasta los siglos XIX-XX, con lectores que anotaban en amárico al margen del ge'ez.
+  - No prueba: No prueba antigüedad del texto por sí solo: una copia reciente puede transmitir un texto antiguo, pero su fecha es la de la copia, no la de la composición.
+- **[HISTORIA] 4Q204: Enoc en arameo y pergamino de la cueva 4, con 72 imágenes oficiales** — Israel Antiquities Authority — Leon Levy Dead Sea Scrolls Digital Library. https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q204-1?locale=en_US
+  - Prueba: Que 4Q204 es un testigo arameo en pergamino de Enoc hallado en la cueva 4 y digitalizado oficialmente con sus datos de catálogo.
+  - No prueba: No prueba por sí solo qué capítulos exactos conserva cada fragmento ni valida literalmente el relato: la ficha da metadatos e imágenes, y la lectura exige la edición académica.
+- **[HISTORIA] Daniel: el único apocalipsis de la Biblia hebrea, según Oxford** — Oxford University Press — Oxford Research Encyclopedia of Religion, Oxford Academic. https://academic.oup.com/edited-volume/62249/chapter/551358644
+  - Prueba: Que la academia clasifica Daniel como literatura apocalíptica de símbolos y resistencia, en dos partes y dos lenguas, comparable al género de 1 Enoc.
+  - No prueba: No prueba que las visiones predigan hechos futuros literales ni que Daniel del siglo VI a.C. escribiera el libro tal como quedó.
+- **[FE] Daniel leído desde la fe católica: consuelo en la persecución de Antíoco IV** — United States Conference of Catholic Bishops (USCCB). https://bible.usccb.org/bible/daniel/0
+  - Prueba: Cómo una tradición de fe lee Daniel hoy: consuelo para perseguidos y esperanza en el reino de Dios, reconociendo a la vez el género apocalíptico.
+  - No prueba: No prueba históricamente cada relato ni obliga a leer las visiones como predicción literal: es una lectura de fe, presentada como tal.
+- **[DOCUMENTO DESCLASIFICADO] CIA: más de 12 millones de páginas desclasificadas CREST en línea desde 2017** — Central Intelligence Agency (CIA). https://www.cia.gov/stories/story/cia-posts-more-than-12-million-pages-of-crest-records-online
+  - Prueba: Que existe un archivo oficial enorme y buscable de documentos desclasificados de la CIA, incluido STAR GATE, y cómo llegó a internet.
+  - No prueba: Desclasificado no significa verdadero: que un papel esté en CREST prueba que la CIA lo guardó y lo liberó, no que cada afirmación dentro sea cierta ni que la visión remota funcione.
+- **[DOCUMENTO DESCLASIFICADO] NARA: los archivos administrativos del Proyecto Blue Book, 1947-1969** — National Archives and Records Administration (NARA) — National Archives Catalog. https://catalog.archives.gov/id/595175
+  - Prueba: Que la Fuerza Aérea investigó ovnis oficialmente de 1947 a 1969 y que su papeleo administrativo es consultable hoy en el archivo nacional.
+  - No prueba: No prueba origen extraterrestre de ningún avistamiento: un expediente prueba que hubo un reporte y una gestión, no qué era lo visto. Desclasificado no es sinónimo de verdadero.
+- **[DOCUMENTO DESCLASIFICADO] NSA: su lista oficial de liberaciones FOIA, con los archivos ovni** — National Security Agency / Central Security Service (NSA/CSS). https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/FOIA-Reports-and-Releases/FOIA-Reports-and-Releases-List/
+  - Prueba: Que la NSA liberó oficialmente por FOIA un conjunto de documentos sobre ovnis y que su índice permite localizar cada uno con su fecha de subida.
+  - No prueba: No prueba que lo afirmado en esos papeles sea verdad: incluye recortes, cartas y opiniones de terceros. Desclasificado prueba liberación oficial, no veracidad.

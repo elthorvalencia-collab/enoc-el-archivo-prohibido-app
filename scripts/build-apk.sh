@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila y firma el APK v1.5 GRANDE (versionCode 15) (INCLUDE_PACKAGES=1 incluye paquetes/ dentro del APK) sin Gradle: aapt2 + javac + d8 + zipalign + apksigner.
+# Compila y firma el APK v1.6 GRANDE (versionCode 16) (INCLUDE_PACKAGES=1 incluye paquetes/ dentro del APK) sin Gradle: aapt2 + javac + d8 + zipalign + apksigner.
 # © 2026 Héctor Valencia. La llave vive fuera del repo (keys/ local, jamás se sube);
 # nunca se imprime la contraseña. Uso:
 #   KEYSTORE=$PWD/keys/enoc.keystore KEY_PASS_FILE=$PWD/keys/pass.txt scripts/build-apk.sh
