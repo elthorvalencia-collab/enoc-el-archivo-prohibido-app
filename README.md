@@ -1,4 +1,4 @@
-# Enoc: El Archivo Prohibido — v1.2 ULTRA AVANZADO
+# Enoc: El Archivo Prohibido — v1.3 GRANDE
 
 **© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
 
@@ -7,6 +7,27 @@
 Versión local jugable en un solo `index.html` (arte v1.2 incrustado),
 sin librerías externas ni internet para jugar. Héctor aprobó avanzar: publicación gratuita
 con link, APK firmado, iPhone, descarga y QR en curso; sin gasto ni cuentas nuevas.
+
+## Qué cambió en v1.3 GRANDE (paquetes reales 150–200 MB)
+
+- **5 cinemáticas de capítulo 1080p** (60 s, H.264, con banda sonora):
+  Hermón, Diluvio, Qumrán, Etiopía y Observatorio. Multi-plano con
+  paneo/zoom cinematográfico, sprites, partículas por nivel, títulos con
+  etiqueta FE/HISTORIA/CIENCIA y aviso «Recreación artística con IA ·
+  no es evidencia · © 2026 Héctor Valencia». Se ven con **▶ Cinemática**
+  y botón **SALTAR** en 🎬 Paquetes grandes.
+- **Banda sonora original completa**: 5 pistas de 3:00 sintetizadas
+  localmente (sin samples de terceros), una por nivel.
+- **Arte HD**: fondos 4K (3840×2160, ampliación del arte original con IA),
+  texturas 2K y personajes HD.
+- **Gestor 🎬 Paquetes grandes** en el menú: tamaño real por paquete,
+  descargar/instalar por nivel con progreso (Wi-Fi recomendado),
+  reproducción sin internet tras instalar y borrado para liberar espacio.
+  Total de paquetes: **191.431.729 bytes (191,4 MB)**; con la base el
+  instalado completo queda dentro de la meta 150–200 MB, sin relleno.
+  Manifiesto con hashes: `paquetes/manifest-grande.json`.
+- **APK GRANDE** con paquetes dentro (sin internet para cinemáticas) y
+  **APK ligero** que los descarga por nivel. Misma llave fija, v1.3.
 
 ## Qué cambió en v1.2
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila y firma el APK v1.2 sin Gradle: aapt2 + javac + d8 + zipalign + apksigner.
+# Compila y firma el APK v1.3 GRANDE (INCLUDE_PACKAGES=1 incluye paquetes/ dentro del APK) sin Gradle: aapt2 + javac + d8 + zipalign + apksigner.
 # © 2026 Héctor Valencia. La llave vive fuera del repo (keys/ local, jamás se sube);
 # nunca se imprime la contraseña. Uso:
 #   KEYSTORE=$PWD/keys/enoc.keystore KEY_PASS_FILE=$PWD/keys/pass.txt scripts/build-apk.sh
@@ -29,6 +29,13 @@ for item in index.html descarga.html privacidad.html terminos.html manifest.webm
     echo "AVISO: falta $item, no entra en este APK" >&2
   fi
 done
+if [ "${INCLUDE_PACKAGES:-0}" = "1" ] && [ -d "$ROOT/paquetes" ]; then
+  mkdir -p "$WORK/assets/paquetes"
+  # Solo medios y manifiesto grande; sin docs viejos ni subcarpetas
+  cp "$ROOT"/paquetes/*.mp4 "$ROOT"/paquetes/*.m4a "$ROOT"/paquetes/*.webp "$WORK/assets/paquetes/"
+  cp "$ROOT/paquetes/manifest-grande.json" "$WORK/assets/paquetes/" 2>/dev/null || true
+  echo "Paquetes GRANDES incluidos en el APK"
+fi
 
 "$BUILD_TOOLS/aapt2" compile --dir "$ROOT/android/app/src/main/res" -o "$WORK/compiled/res.zip"
 "$BUILD_TOOLS/aapt2" link \
