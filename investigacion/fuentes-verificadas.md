@@ -1,7 +1,7 @@
 # Enoc: El Archivo Prohibido — Fuentes verificadas
 
-**Fecha de consulta:** 2026-12-25 (fichas v1.7); base 2026-12-24  
-**Fichas verificadas:** 83  
+**Fecha de consulta:** 2026-12-25 (fichas v1.8); base 2026-12-24  
+**Fichas verificadas:** 93  
 **Uso:** expediente para integrar en la app. No es el texto de la app ni una publicación.
 
 ## Método
@@ -59,8 +59,8 @@
 
 ## Resumen del expediente
 
-- Por categoría: Enoc y manuscritos: 8, Mesopotamia y diluvio: 7, Ciencia de eras: 8, Civilizaciones y colapsos: 7, Archivos públicos y desclasificados: 16, Acceso abierto: 5, El Libro de las Luminarias: 10, El Libro de las Parábolas y el juicio: 8, El Libro de los Sueños y el Apocalipsis Animal: 7, La Epístola de Enoc: 7
-- Por etiqueta: HISTORIA: 43, FE: 5, CIENCIA: 18, TEORÍA SIN PRUEBA: 1, DOCUMENTO DESCLASIFICADO: 16
+- Por categoría: Enoc y manuscritos: 8, Mesopotamia y diluvio: 7, Ciencia de eras: 8, Civilizaciones y colapsos: 7, Archivos públicos y desclasificados: 19, Acceso abierto: 5, El Libro de las Luminarias: 10, El Libro de las Parábolas y el juicio: 8, El Libro de los Sueños y el Apocalipsis Animal: 7, La Epístola de Enoc: 7, Los Secretos de Enoc: 7
+- Por etiqueta: HISTORIA: 50, FE: 5, CIENCIA: 18, TEORÍA SIN PRUEBA: 1, DOCUMENTO DESCLASIFICADO: 19
 
 ## Fichas verificadas
 
@@ -885,3 +885,38 @@ Integradas al Archivo Mundial (83 fichas + guía = 84 tarjetas). Mismo esquema d
 - **[DOCUMENTO DESCLASIFICADO] Reino Unido: detrás del escritorio OVNI, sin equipos secretos tipo X-Files** — The National Archives / Ministry of Defence. https://cdn.nationalarchives.gov.uk/documents/ufo-files-reveal-behind-the-scenes-of-the-ufo-desk.pdf
   - Prueba: Cómo funcionaba por dentro la oficina británica que recibía reportes OVNI y que sus propios papeles negaban evidencia sólida de naves alienígenas.
   - No prueba: No prueba visitas alienígenas ni un ocultamiento de tecnología: que un informe especule sobre motivos o armas posibles no lo convierte en hecho. Desclasificado no significa verdadero.
+
+## Fichas v1.8 — Los Secretos de Enoc (2 Enoc) y desclasificados (2026-12-25)
+
+Integradas al Archivo Mundial (93 fichas + guía = 94 tarjetas). Ancla honesta: 2 Enoc es obra distinta de 1 Enoc, no canon en ninguna tradición judía ni cristiana, datación y origen en debate; diez cielos = recensión larga, siete = recensión corta; manuscritos eslavos s. XIV-XVIII y fragmentos coptos de Qasr Ibrim; Melquisedec caps. 68-73. Desclasificado no significa verdadero; Nibiru sigue sin base y el Planeta Nueve es hipótesis lejana.
+
+- **[HISTORIA] 2 Enoc no es 1 Enoc ni es canon: siete cielos en una versión, diez en la otra** — BiblicalTraining Library. https://www.biblicaltraining.org/library/slavonic-book-of-enoch
+  - Prueba: Que 2 Enoc es una obra distinta de 1 Enoc, que existe en recensión corta de siete cielos y larga de diez, y que no es canon en ninguna tradición judía ni cristiana según esta fuente.
+  - No prueba: No prueba una fecha cerrada ni un autor: la propia página advierte que fecha y origen se debaten y que los copistas pudieron añadir o retocar pasajes durante siglos.
+- **[HISTORIA] Más de veinte manuscritos eslavos, siglos XIV-XVIII, y un original griego perdido** — Marquette University — página de Andrei Orlov (MAQOM). https://www.marquette.edu/maqom/2enoch.html
+  - Prueba: Cómo se transmitió el texto: copias eslavas medievales tardías dentro de colecciones, dos recensiones y una traducción probable desde el griego.
+  - No prueba: No prueba que el texto se escribiera en el siglo XIV ni en el siglo I: las copias son medievales y la fecha de composición se deduce solo de evidencia interna, en debate académico.
+- **[HISTORIA] Fragmentos coptos de 2 Enoc en Qasr Ibrim: ya no solo eslavo** — DBMNT — Database of Medieval Nubian Texts (uw.edu.pl). https://www.dbmnt.uw.edu.pl/texts/1731/
+  - Prueba: Que existió una versión copta de 2 Enoc copiada entre los siglos VIII y X en Nubia, siglos antes que los manuscritos eslavos conservados.
+  - No prueba: No prueba la fecha original de composición ni dónde están hoy los fragmentos: la ficha dice ubicación actual desconocida y solo cubren los capítulos 36-42.
+- **[HISTORIA] El nacimiento milagroso de Melquisedec cierra 2 Enoc (capítulos 68-73)** — Marquette University — Andrei Orlov; artículo en Journal for the Study of Judaism 31 (2000). https://www.marquette.edu/maqom/melchizedek.html
+  - Prueba: Que el relato de Melquisedec es parte integral de 2 Enoc en ambas recensiones y cómo la obra construye una línea sacerdotal alternativa a la de Noé y Sem.
+  - No prueba: No prueba que Melquisedec naciera así ni que fuera nieto de Lamec: Génesis 14 solo lo presenta como rey de Salem y sacerdote, y esta genealogía es la invención literaria de 2 Enoc, obra no canónica.
+- **[HISTORIA] Segundo cielo, ángeles presos; quinto cielo, los Grigori en silencio** — Jewish Encyclopedia (JewishEncyclopedia.com). https://www.jewishencyclopedia.com/articles/5773
+  - Prueba: Cómo se leía y resumía el mapa de cielos de 2 Enoc, con ángeles presos en el segundo y Grigori de luto en el quinto, cuando la obra acababa de llegar a la ciencia occidental.
+  - No prueba: No prueba que esos cielos existan así ni refleja el estado actual del estudio: es un resumen antiguo, con el esquema de siete cielos, anterior a los fragmentos coptos y a la investigación moderna de las recensiones.
+- **[HISTORIA] El Testamento de Leví: otro viaje por siete cielos** — Christian Classics Ethereal Library (CCEL); Ante-Nicene Fathers, vol. VIII, ed. Philip Schaff. https://ccel.org/ccel/schaff/anf08.iii.v.html
+  - Prueba: Que la literatura antigua imaginó varios mapas de siete cielos con funciones distintas, y cuál es el del Testamento de Leví.
+  - No prueba: No prueba que Leví histórico subiera al cielo ni que su mapa coincida con el de 2 Enoc: son obras distintas, con cielos amueblados de forma diferente.
+- **[HISTORIA] La Ascensión de Isaías: siete cielos conservados completos solo en ge'ez** — Cambridge University Press — The Cambridge Edition of Early Christian Writings, extracto. https://assets.cambridge.org/97811070/62139/excerpt/9781107062139_excerpt.pdf
+  - Prueba: Que otra ascensión antigua ordenó el cielo en siete pisos de gloria creciente y que su transmisión también depende de copias muy posteriores al original perdido.
+  - No prueba: No prueba fecha ni lugar cerrados de composición, ni que Isaías hiciera ese viaje: la propia introducción declara que no hay consenso.
+- **[DOCUMENTO DESCLASIFICADO] CIA: cientos de documentos OVNI desclasificados en 1978** — Central Intelligence Agency (CIA). https://www.cia.gov/stories/story/take-a-peek-into-our-x-files/
+  - Prueba: Que la CIA investigó reportes OVNI en la Guerra Fría, guardó los papeles y los liberó en 1978, incluidos informes de avistamientos y evaluaciones científicas internas.
+  - No prueba: No prueba platillos extraterrestres: un reporte archivado prueba que alguien reportó algo y que la agencia lo estudió, no que el contenido sea verdad. Desclasificado no significa verdadero.
+- **[DOCUMENTO DESCLASIFICADO] NARA: la Colección de Registros UAP, Grupo de Registros 615** — National Archives and Records Administration (NARA). https://www.archives.gov/research/topics/uaps/faqs
+  - Prueba: Que existe por ley un archivo oficial único para reunir y publicar los registros UAP de las agencias, y cómo se transfieren y se accede a ellos.
+  - No prueba: No prueba que exista tecnología no humana: que la ley use esa frase para definir qué papeles juntar no convierte la afirmación en hecho. No identificado no significa alienígena.
+- **[DOCUMENTO DESCLASIFICADO] Reino Unido: guía oficial para investigar los archivos OVNI** — The National Archives. https://cdn.nationalarchives.gov.uk/documents/ufo-research-guide-2013.pdf
+  - Prueba: Cómo define el archivo británico un OVNI, qué explicaciones ordinarias hallaron las investigaciones y qué expedientes existen para cada época.
+  - No prueba: No prueba visitas alienígenas: que algunos casos queden sin explicación común los deja no identificados, no extraterrestres, como la propia guía advierte.

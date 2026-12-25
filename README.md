@@ -1,8 +1,58 @@
-# Enoc: El Archivo Prohibido — v1.7 GRANDE FINAL
+# Enoc: El Archivo Prohibido — v1.8 GRANDE Temporada 2
 
 **© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
 
 > **No te creas el rumor. Abre el archivo y compruébalo jugando.**
+
+## Qué cambió en v1.8 GRANDE Temporada 2 (capítulo 10 · Los Secretos)
+
+- **Temporada 2: capítulo 10 jugable «Los Secretos de Enoc»** (2 Enoc):
+  escalera de los diez cielos con puertas de cielo (siete menta de la
+  recensión corta + tres doradas de la larga), Grigori en silencio,
+  altar de Melquisedec, Sabio, 4 guardianes y jefe «Centinela de los
+  Diez Cielos», 5 fragmentos, 2 mecanismos («Escalera de los diez
+  cielos» y «Sello de Melquisedec»), tablillas, quiz honesto (2 Enoc
+  es obra distinta de 1 Enoc y no es canon en ninguna tradición judía
+  ni cristiana; diez cielos = recensión larga, siete = recensión
+  corta; datación y origen en debate; manuscritos eslavos s. XIV-XVIII
+  y fragmentos coptos de Qasr Ibrim; Melquisedec caps. 68-73),
+  reliquia «Códice Eslavo de los Secretos» ligada a la ficha real de
+  manuscritos eslavos (Marquette/Orlov) y «Sello de los Secretos» en el
+  Pasaporte. Guardado compatible: quien terminó el nivel 9 en v1.7
+  abre el 10 sin repetir, con sellos, récords, reliquias y certificado
+  previos intactos.
+- **🏅 Liga del Archivo local semanal**: puntos por sellos, expedición,
+  reto semanal y diario dentro de la semana ISO, tabla local con tu
+  jugador y rangos de referencia claramente locales/simulados, sin
+  servidor, sin premios inventados y sin castigo. ES/EN.
+- **Archivo Mundial 94 tarjetas** (93 fuentes verificadas + guía): 10
+  fichas nuevas v1.8 (2 Enoc no canon, manuscritos eslavos, fragmentos
+  coptos de Qasr Ibrim, Melquisedec, Grigori, Testamento de Leví,
+  Ascensión de Isaías y desclasificados CIA / NARA RG615 / Reino
+  Unido), cada una con qué prueba y qué NO prueba. Desclasificado no
+  significa verdadero; Nibiru sigue sin base y el Planeta Nueve es una
+  hipótesis lejana. Filtro «Los Secretos de Enoc» y buscador.
+- **Ceremonia Archivo Completo Temporada 2 + certificado de 10 sellos**
+  (nombre editable solo local, compartible), sin romper la ceremonia
+  de 9 de la Temporada 1. **🗺️ Mapa de los 10 capítulos** con el matiz
+  honesto de 2 Enoc. **🧙 Pregúntale al Sabio**: 16 preguntas (+4 del
+  capítulo 10). **🏛️ Museo del Archivo** con 10 carteles y banda por
+  capítulo. **🏁 Ruta completa** encadena los 10 capítulos sellados.
+  **🧭 Expedición** también en el capítulo 10.
+- **Paquetes 543.550.496 bytes** (10 niveles + Museo + arte HD):
+  paquete nivel 10 = 44.816.990 B y extra Museo = 19.296.901 B
+  (cartel 10 + banda FLAC 10); Museo completo = 166.897.471 B.
+  Cinemáticas 1080p 60 s, banda sonora original 3:00 y arte 4K por
+  nivel; arte IA etiquetado recreación, no evidencia. APK ligero
+  8.893.861 B y APK GRANDE 552.463.590 B, versionCode 18 / versionName
+  1.8, misma llave fija fuera del repo, instalable encima de v1.7,
+  targetSdk 35 sin aviso de versión anterior.
+- Aviso de actualización dentro de la app hacia `descarga.html`, caché
+  web/iPhone refrescada (sw.js y manifest v1.8). Intro oficial Héctor
+  Valencia v22.4 intacta. Gratis en prueba. QA v1.8 104/104 PASS (toque
+  real 360×800 y 800×360, consola limpia).
+
+## Historial v1.7 GRANDE FINAL
 
 ## Qué cambió en v1.7 GRANDE FINAL (capítulo 9 · La Epístola)
 
@@ -43,7 +93,7 @@
   (cartel 9 + banda FLAC 9); Museo completo = 147.600.570 B.
   Cinemáticas 1080p 60 s, banda sonora original 3:00 y arte 4K por
   nivel; arte IA etiquetado recreación, no evidencia. APK ligero
-  8.091.045 B y APK GRANDE 008.091.045 B, versionCode 17 / versionName 1.7,
+  8.091.045 B y APK GRANDE 487.545.524 B, versionCode 17 / versionName 1.7,
   misma llave fija fuera del repo.
 - Intro oficial Héctor Valencia v22.4 intacta. Gratis en prueba.
   QA v1.7 95/95 PASS (toque real 360×800 y 800×360, consola limpia).

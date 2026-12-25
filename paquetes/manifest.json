@@ -1,14 +1,14 @@
 {
  "project": "Enoc: El Archivo Prohibido",
- "version": "1.7 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
+ "version": "1.8 GRANDE Temporada 2 (plan histórico v1.2; vigente: manifest-grande.json)",
  "copyright": "© 2026 Héctor Valencia",
- "status": "local v1.7 completa, sin publicar; paquetes reales en manifest-grande.json",
+ "status": "local v1.8 completa, sin publicar; paquetes reales en manifest-grande.json",
  "snapshotNote": "Bytes y hashes exactos al cerrar v1.2. index.html es un solo archivo completo: fondos HD y arte v1.2 incrustados en data URI para abrir como archivo local sin canvas contaminado. assets-hd/ y assets-v12/ son la fuente para paquetes por nivel y NO se cuentan dos veces en el peso instalado.",
  "playableNow": {
   "path": "index.html",
-  "bytes": 9164406,
-  "sha256": "ef28de1f9769818520c629a7da2cfbb1f6677bd86d971c6fcf0529eebd27dab6",
-  "note": "Archivo único completo v1.7: 9 capítulos, Archivo Mundial 84, mapa de los 9 capítulos, Archivo Completo con certificado, fondos HD y arte incrustados. Paquetes grandes aparte (manifest-grande.json)."
+  "bytes": 10250073,
+  "sha256": "2c247363d79938cee972d0bca62b0b1cc8398a88f009b564fd10ec768e703536",
+  "note": "Archivo único completo v1.8 Temporada 2: 10 capítulos, Archivo Mundial 94, Liga del Archivo local, mapa de los 10 capítulos, certificado de 10 sellos, fondos HD y arte incrustados. Paquetes grandes aparte (manifest-grande.json)."
  },
  "alphaMethod": "Fondo negro conectado desde los bordes (canal max<=8, 4-conectado) + cierre morfológico r=9 solo donde hay color (croma>=4 o max>=10) para tapar agujeros en ropa oscura + feather por zonas: banda estrecha 5px/curva dura en ropa y pies, banda ancha 16px/curva suave solo en brillo (farol del personaje, gema del Sabio); interior alpha=255 forzado. Guardián: banda 14px uniforme (alas/humo). Limitación honesta: el bolsillo negro encerrado entre báculo y capa del personaje queda opaco (quitarlo con umbral global agujerea la túnica, probado); invisible sobre escenas oscuras.",
  "assetsV12": {
@@ -506,8 +506,8 @@
   "botonesToqueReal": "266/266 PASS vertical 360x800 y horizontal 800x360 (pruebas/qa-botones-v12-registro.md)",
   "funcional": "24/24 PASS, 5 niveles, quiz, victoria, gráficos, Archivo 44, caso, tarjeta, foto, consola limpia (pruebas/qa-v12-resultados.json)"
  },
- "v17Grande": {
-  "totalPaquetesBytes": 479436605,
+ "v18Grande": {
+  "totalPaquetesBytes": 543550496,
   "paquetes": [
    {
     "id": "nivel1",
@@ -780,9 +780,36 @@
     ]
    },
    {
+    "id": "nivel10",
+    "nombre": "Los Secretos de Enoc",
+    "bytes": 44816990,
+    "archivos": [
+     {
+      "archivo": "nivel10-secretos-cinematica.mp4",
+      "bytes": 35705455,
+      "sha256": "001a9c8f57a24d3edfcbcc6e3943f928c5319bf7ac91ea1f78a6c8de77d0e0e9"
+     },
+     {
+      "archivo": "nivel10-secretos-banda-sonora.m4a",
+      "bytes": 5792367,
+      "sha256": "15a2c16666aadbc87d904c06ca76a9e6cf7013895c372b2c538677756613a8ff"
+     },
+     {
+      "archivo": "nivel10-secretos-fondo-4k.webp",
+      "bytes": 1844994,
+      "sha256": "0a2d9ab08b9e1e7e33484aea5bd3436f9deca9b8d1826fe0cb6c57a3824ecd45"
+     },
+     {
+      "archivo": "nivel10-secretos-textura-2k.webp",
+      "bytes": 1474174,
+      "sha256": "02eca1713bbfba56a4033e874a93e83f860d76d08ee9e6acd58a777c0fc5ecb7"
+     }
+    ]
+   },
+   {
     "id": "museo",
     "nombre": "Museo del Archivo (sin pérdida + carteles)",
-    "bytes": 147600570,
+    "bytes": 166897471,
     "archivos": [
      {
       "archivo": "cartel-capitulo1-hermon.png",
@@ -873,6 +900,16 @@
       "archivo": "nivel9-epistola-banda-sonora.flac",
       "bytes": 16373322,
       "sha256": "0d0842a1a3fb8289f4929a8cd36d142255ff4372799a09cb10a90529e13e0f31"
+     },
+     {
+      "archivo": "cartel-capitulo10-secretos.png",
+      "bytes": 1671248,
+      "sha256": "2eaaa740f552eecd70f85a30defc0e214d92f369d7930df20b64ab4ba4e1f8b4"
+     },
+     {
+      "archivo": "nivel10-secretos-banda-sonora.flac",
+      "bytes": 17625653,
+      "sha256": "6f9956f8bd097d9030573a7c9e5fcd50a449dcdfca050360f3afcc1bcad3ebc6"
      }
     ]
    }

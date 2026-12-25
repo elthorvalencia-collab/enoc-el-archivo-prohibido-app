@@ -1,8 +1,8 @@
 {
  "project": "Enoc: El Archivo Prohibido",
- "version": "1.7 GRANDE",
+ "version": "1.8 GRANDE Temporada 2",
  "copyright": "© 2026 Héctor Valencia",
- "nota": "Paquetes reales sin relleno: 9 cinemáticas 1080p 60 s, banda sonora 3:00, arte HD/4K y Museo del Archivo (9 bandas FLAC sin pérdida + 9 carteles de capítulo). Arte IA = recreación artística, no evidencia. Las cinemáticas viajan en el repo en partes .part0/.part1 (16.000.000 B) y se reensamblan en GitHub Actions.",
+ "nota": "Paquetes reales sin relleno: 10 cinemáticas 1080p 60 s, banda sonora 3:00, arte HD/4K y Museo del Archivo (10 bandas FLAC sin pérdida + 10 carteles de capítulo). Arte IA = recreación artística, no evidencia. Las cinemáticas viajan en el repo en partes .part0/.part1 (16.000.000 B) y se reensamblan en GitHub Actions.",
  "paquetes": [
   {
    "id": "nivel1",
@@ -325,10 +325,42 @@
    ]
   },
   {
+   "id": "nivel10",
+   "nombre": "Los Secretos de Enoc",
+   "etiqueta": "historia",
+   "bytes": 44816990,
+   "archivos": [
+    {
+     "archivo": "nivel10-secretos-cinematica.mp4",
+     "contenido": "Cinemática 1080p · 60 s",
+     "bytes": 35705455,
+     "sha256": "001a9c8f57a24d3edfcbcc6e3943f928c5319bf7ac91ea1f78a6c8de77d0e0e9"
+    },
+    {
+     "archivo": "nivel10-secretos-banda-sonora.m4a",
+     "contenido": "Banda sonora · 3:00",
+     "bytes": 5792367,
+     "sha256": "15a2c16666aadbc87d904c06ca76a9e6cf7013895c372b2c538677756613a8ff"
+    },
+    {
+     "archivo": "nivel10-secretos-fondo-4k.webp",
+     "contenido": "Fondo 4K",
+     "bytes": 1844994,
+     "sha256": "0a2d9ab08b9e1e7e33484aea5bd3436f9deca9b8d1826fe0cb6c57a3824ecd45"
+    },
+    {
+     "archivo": "nivel10-secretos-textura-2k.webp",
+     "contenido": "Textura 2K",
+     "bytes": 1474174,
+     "sha256": "02eca1713bbfba56a4033e874a93e83f860d76d08ee9e6acd58a777c0fc5ecb7"
+    }
+   ]
+  },
+  {
    "id": "museo",
    "nombre": "Museo del Archivo (sin pérdida + carteles)",
    "etiqueta": "historia",
-   "bytes": 147600570,
+   "bytes": 166897471,
    "archivos": [
     {
      "archivo": "cartel-capitulo1-hermon.png",
@@ -437,9 +469,21 @@
      "contenido": "Banda sonora sin pérdida FLAC · 3:00",
      "bytes": 16373322,
      "sha256": "0d0842a1a3fb8289f4929a8cd36d142255ff4372799a09cb10a90529e13e0f31"
+    },
+    {
+     "archivo": "cartel-capitulo10-secretos.png",
+     "contenido": "Cartel de capítulo 1080×1350",
+     "bytes": 1671248,
+     "sha256": "2eaaa740f552eecd70f85a30defc0e214d92f369d7930df20b64ab4ba4e1f8b4"
+    },
+    {
+     "archivo": "nivel10-secretos-banda-sonora.flac",
+     "contenido": "Banda sonora sin pérdida FLAC · 3:00",
+     "bytes": 17625653,
+     "sha256": "6f9956f8bd097d9030573a7c9e5fcd50a449dcdfca050360f3afcc1bcad3ebc6"
     }
    ]
   }
  ],
- "totalPaquetesBytes": 479436605
+ "totalPaquetesBytes": 543550496
 }
