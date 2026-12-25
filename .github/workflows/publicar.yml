@@ -1,4 +1,4 @@
-name: Publicar Enoc v1.2
+name: Publicar Enoc v1.3 GRANDE
 on:
   push:
     branches: [main]
@@ -22,6 +22,7 @@ jobs:
         run: |
           mkdir -p _site
           for item in index.html descarga.html privacidad.html terminos.html manifest.webmanifest sw.js LICENSE AUTORIA.md app investigacion; do cp -r "$item" _site/; done
+          mkdir -p _site/paquetes && cp paquetes/*.m4a paquetes/*.webp paquetes/manifest-grande.json _site/paquetes/ && for p in paquetes/*.mp4.part0; do cat "$p" "${p%.part0}.part1" > "_site/paquetes/$(basename "${p%.part0}")"; done && ls -lh _site/paquetes/*.mp4
           python3 scripts/decode-assets.py _site
           sha256sum enoc-el-archivo-prohibido.apk | tee apk-sha256.txt
           ls -lh enoc-el-archivo-prohibido.apk
@@ -36,13 +37,13 @@ jobs:
       - name: Desplegar sitio
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Publicar APK Android v1.2
+      - name: Publicar APK Android v1.3 ligero
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.2
-          name: Enoc El Archivo Prohibido v1.2 ULTRA
+          tag_name: v1.3
+          name: Enoc El Archivo Prohibido v1.3 GRANDE
           body: |
-            Descarga Android de Enoc: El Archivo Prohibido v1.2 ULTRA AVANZADO.
+            Descarga Android de Enoc: El Archivo Prohibido v1.3 GRANDE. APK ligero aquí; paquetes por nivel desde el juego web y APK GRANDE como asset cuando esté subido.
             No te creas el rumor. Abre el archivo y compruébalo jugando.
             Juego web e iPhone: https://elthorvalencia-collab.github.io/enoc-el-archivo-prohibido-app/
             © 2026 Héctor Valencia. Arte con IA: recreación artística, no evidencia.
