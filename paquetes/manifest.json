@@ -1,14 +1,14 @@
 {
   "project": "Enoc: El Archivo Prohibido",
-  "version": "1.2 ULTRA AVANZADO — local jugable, QA táctil 266/266",
+  "version": "1.4 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
   "copyright": "© 2026 Héctor Valencia",
-  "status": "local, Publicación gratuita aprobada por Héctor (link/APK/iPhone/descarga/QR)",
+  "status": "local v1.4 completa, sin publicar; paquetes reales en manifest-grande.json",
   "snapshotNote": "Bytes y hashes exactos al cerrar v1.2. index.html es un solo archivo completo: fondos HD y arte v1.2 incrustados en data URI para abrir como archivo local sin canvas contaminado. assets-hd/ y assets-v12/ son la fuente para paquetes por nivel y NO se cuentan dos veces en el peso instalado.",
   "playableNow": {
     "path": "index.html",
-    "bytes": 4737388,
-    "sha256": "4bc29327f8b4b97b0aa7d62826e684d32719990a999a37295bd0c7d1a260e491",
-    "note": "Archivo único completo (fondos HD + sprites/texturas v1.2 incrustados). Estimación instalada actual = este tamaño; APK futuro añadiría su sobrecarga y podría cargar paquetes por nivel desde assets-hd/assets-v12 sin duplicar."
+    "bytes": 6015672,
+    "sha256": "0f2669fa2da7edbb6ff54012bb40ce1afb7ecbd50551144dd2d9d7f3c0a93006",
+    "note": "Archivo único completo v1.4: 6 capítulos, fondos HD y arte incrustados. Paquetes grandes aparte (manifest-grande.json)."
   },
   "alphaMethod": "Fondo negro conectado desde los bordes (canal max<=8, 4-conectado) + cierre morfológico r=9 solo donde hay color (croma>=4 o max>=10) para tapar agujeros en ropa oscura + feather por zonas: banda estrecha 5px/curva dura en ropa y pies, banda ancha 16px/curva suave solo en brillo (farol del personaje, gema del Sabio); interior alpha=255 forzado. Guardián: banda 14px uniforme (alas/humo). Limitación honesta: el bolsillo negro encerrado entre báculo y capa del personaje queda opaco (quitarlo con umbral global agujerea la túnica, probado); invisible sobre escenas oscuras.",
   "assetsV12": {

@@ -1,7 +1,7 @@
 # Enoc: El Archivo Prohibido — Fuentes verificadas
 
 **Fecha de consulta:** 2026-12-24  
-**Fichas verificadas:** 43  
+**Fichas verificadas:** 53  
 **Uso:** expediente para integrar en la app. No es el texto de la app ni una publicación.
 
 ## Método
@@ -746,3 +746,39 @@
 - «Ark Tablet» sin página oficial clara del British Museum en la búsqueda; NCSE y síntesis secundarias no sustituyen museo/universidad.
 - `unesco.cc`: no es el sitio oficial `whc.unesco.org`.
 - Filtraciones y material clasificado no público: excluidos por regla del proyecto.
+
+
+## El Libro de las Luminarias (v1.4, 10 fichas nuevas)
+
+Integradas al Archivo Mundial (53 fichas + guía = 54 tarjetas). URLs limpias de parámetros de rastreo (utm/fbclid/ref) y reabiertas para confirmar el 2026-12-24/25.
+
+- **[HISTORIA] 4Q208-211: los fragmentos arameos del Libro Astronómico de Enoc** — New York University — Institute for the Study of the Ancient World (ISAW), Ancient World Digital Library. https://dlib.nyu.edu/awdl/isaw/ancient-jewish-sciences/chapter3.xhtml
+  - Prueba: Que el Libro de las Luminarias circuló en arameo en Qumrán con tablas lunares detalladas, distintas y más amplias que las de la versión etiópica.
+  - No prueba: No prueba que un ángel dictara los datos ni que Enoc bíblico lo escribiera; la relación exacta entre el texto arameo y el etiópico sigue siendo un problema de estudio.
+- **[HISTORIA] 4Q321 Mishmarot: el calendario solar de 364 días de Qumrán** — Library of Congress, con material cortesía de la Israel Antiquities Authority. https://www.loc.gov/exhibits/scrolls/late.html
+  - Prueba: Que en Qumrán se copiaba y defendía un calendario solar de 364 días con fiestas en día fijo de la semana.
+  - No prueba: No prueba que ese calendario coincida con el año solar real (de unos 365,25 días) ni que todo el pueblo judío lo usara; era el calendario de esa comunidad.
+- **[HISTORIA] MUL.APIN: el compendio astronómico babilónico en una tablilla** — Cuneiform Digital Library Initiative (CDLI); objeto en el British Museum. https://cdli.earth/artifacts/479385
+  - Prueba: Que en Babilonia se copiaban compendios ordenados de ciencia astral en tablillas de arcilla siglos antes de Cristo.
+  - No prueba: No prueba de dónde salió exactamente esta copia ni que sus listas fueran astronomía moderna; es el saber del cielo de su época.
+- **[HISTORIA] Egipto: año civil de 365 días, decanos y relojes de agua** — The Metropolitan Museum of Art. https://www.metmuseum.org/essays/telling-time-in-ancient-egypt
+  - Prueba: Que Egipto ordenó el año en 365 días y medía las horas con estrellas, sombra y agua mucho antes de los relojes modernos.
+  - No prueba: No prueba que su calendario quedara siempre pegado a las estaciones: sin día extra, se iba desfasando, y la fecha exacta de su creación aún se discute.
+- **[HISTORIA] Calendarios mayas: Haab de 365, Tzolk'in de 260 y Cuenta Larga** — Smithsonian Institution — National Museum of the American Indian, Living Maya Time. https://maya.nmai.si.edu/calendar/calendar-system
+  - Prueba: Que los mayas llevaban cuentas del tiempo muy precisas y entrelazadas, y que comunidades mayas actuales siguen practicando estos calendarios.
+  - No prueba: No prueba una profecía del fin del mundo en 2012: la fuente habla del cierre de un ciclo de la Cuenta Larga, no del fin de la humanidad.
+- **[HISTORIA] Stonehenge: piedras alineadas con los solsticios** — English Heritage. https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge
+  - Prueba: Que sus constructores alinearon el monumento con la salida y puesta del Sol en los solsticios, los extremos del año solar.
+  - No prueba: No prueba que fuera una computadora de eclipses ni obra de extraterrestres; su uso exacto y la parte lunar siguen en debate.
+- **[HISTORIA] El mecanismo de Anticitera: instrumento griego de pronósticos del cielo** — National Archaeological Museum, Athens. https://www.namuseum.gr/en/collections/
+  - Prueba: Que en el mundo griego antiguo existió un instrumento mecánico capaz de pronosticar fenómenos astronómicos y fechas de calendario.
+  - No prueba: No prueba tecnología imposible para su época ni visitantes de otro mundo: prueba el nivel de la ciencia e ingeniería griegas de su tiempo.
+- **[CIENCIA] Fases de la Luna según NASA: el ciclo de 29,5 días** — NASA Science. https://science.nasa.gov/moon/moon-phases
+  - Prueba: La causa física de las fases y su ritmo medido de 29,5 días, el mismo ciclo que las tablas antiguas intentaban seguir.
+  - No prueba: No prueba que las fases las cause la sombra de la Tierra: eso solo pasa en un eclipse lunar, no cada mes.
+- **[CIENCIA] Eclipses según NASA: sombras alineadas, no señales ocultas** — NASA Science. https://science.nasa.gov/moon/eclipses/
+  - Prueba: Que los eclipses son sombras predecibles de una alineación, con fechas y lugares calculables, como buscaban los calendarios antiguos.
+  - No prueba: No prueba presagios ni castigos: un eclipse no anuncia desgracias, y mirar el Sol sin protección especial sí daña los ojos.
+- **[CIENCIA] Gaia de la ESA: el mapa moderno de casi dos mil millones de estrellas** — European Space Agency (ESA). https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-factsheet
+  - Prueba: Que la astronomía moderna mide miles de millones de estrellas con instrumentos espaciales, muy lejos de las listas a ojo desnudo de la antigüedad.
+  - No prueba: No prueba que los antiguos conocieran estas distancias ni que las estrellas decidan el destino de las personas.

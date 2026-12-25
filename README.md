@@ -1,4 +1,4 @@
-# Enoc: El Archivo Prohibido — v1.3 GRANDE
+# Enoc: El Archivo Prohibido — v1.4 GRANDE
 
 **© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
 
@@ -7,6 +7,38 @@
 Versión local jugable en un solo `index.html` (arte v1.2 incrustado),
 sin librerías externas ni internet para jugar. Héctor aprobó avanzar: publicación gratuita
 con link, APK firmado, iPhone, descarga y QR en curso; sin gasto ni cuentas nuevas.
+
+## Qué cambió en v1.4 GRANDE (capítulo 6 · Luminarias)
+
+- **Capítulo 6 jugable «El Libro de las Luminarias»**: observatorio solar
+  propio con puertas del Sol, calendario circular de 364 días, fases de
+  la Luna, Sabio, guardianes y jefe «Guardián de las Puertas del Sol»,
+  5 fragmentos, 2 mecanismos, tablillas, quiz honesto astronomía
+  antigua vs ciencia, reliquia «Tabla Lunar de Qumrán» ligada a la
+  ficha real 4Q208-211 y sello nuevo «Sello de las Luminarias» en el
+  Pasaporte. Fondo y textura nuevos incrustados como los demás niveles.
+- **Archivo Mundial 54 tarjetas** (53 fuentes verificadas + guía): 10
+  fichas nuevas del Libro de las Luminarias (7 HISTORIA, 3 CIENCIA;
+  4Q208-211, 4Q321, MUL.APIN, Egipto, mayas, Stonehenge, Anticitera,
+  fases y eclipses NASA, Gaia ESA), URLs limpias de rastreo y
+  reabiertas. Filtros y buscador como siempre.
+- **Reto semanal local** determinista por semana, sin servidor y sin
+  castigo por faltar; caso del día mejorado (últimos 7 días y pista de
+  la etiqueta de mañana).
+- **Idioma ES/EN**: interruptor 🌐 en el menú principal, botones clave
+  traducidos y guardado persistente sin romper el avance. El contenido
+  del Archivo Mundial queda en español con sus fuentes citadas.
+- **Paquete nivel 6** en 🎬 Paquetes grandes: cinemática 1080p, banda
+  sonora, fondo 4K y textura 2K = 37.376.041 bytes. Total paquetes:
+  **228.807.770 bytes (228,8 MB)**, hashes en
+  `paquetes/manifest-grande.json`.
+- **APK ligero v1.4** (5.780.901 bytes) y **APK GRANDE v1.4**
+  (234.598.362 bytes, paquetes dentro), misma llave fija,
+  versionCode 14. El GRANDE viaja en `apk-grande-partes/` en 15 trozos
+  de 16.000.000 bytes; Actions reensambla cinemáticas 1-6 y el APK
+  GRANDE, verifica SHA-256 y publica la release v1.4 con ambos APK.
+- Guardado compatible con v1.3 (misma clave; campos nuevos con
+  valores por defecto). Intro oficial Héctor Valencia v22.4 intacta.
 
 ## Qué cambió en v1.3 GRANDE (paquetes reales 150–200 MB)
 
@@ -124,7 +156,7 @@ canales oficiales; desclasificado ≠ automáticamente verdadero.
 
 ## Documentos del proyecto
 
-- `investigacion/fuentes-verificadas.md` y `.json`: 43 fichas verificadas.
+- `investigacion/fuentes-verificadas.md` y `.json`: 53 fichas verificadas (+ `fichas-v14-luminarias.json`).
 - `innovacion-demanda.md`: gancho, retención y prioridades.
 - `misiones-y-dialogos.md`: guion, tutorial, niveles, casos y tarjetas.
 - `qa-director-maximo.md`: criterio P0 y capturas obligatorias.

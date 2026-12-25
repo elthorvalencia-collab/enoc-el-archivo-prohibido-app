@@ -1,9 +1,8 @@
 {
   "project": "Enoc: El Archivo Prohibido",
-  "version": "1.3 GRANDE",
+  "version": "1.4 GRANDE",
   "copyright": "© 2026 Héctor Valencia",
-  "nota": "Paquetes reales sin relleno: cinemáticas 1080p 60 s con banda sonora, banda sonora completa 3:00 y arte HD/4K. Arte IA = recreación artística, no evidencia.",
-  "totalPaquetesBytes": 191431729,
+  "nota": "Paquetes reales sin relleno: 6 cinemáticas 1080p 60 s con banda sonora, banda sonora completa 3:00 y arte HD/4K. Arte IA = recreación artística, no evidencia. Las cinemáticas viajan en el repo en partes .part0/.part1 (16.000.000 B) y se reensamblan en GitHub Actions.",
   "paquetes": [
     {
       "id": "nivel1",
@@ -166,6 +165,38 @@
       ]
     },
     {
+      "id": "nivel6",
+      "nombre": "El Libro de las Luminarias",
+      "etiqueta": "historia",
+      "bytes": 37376041,
+      "archivos": [
+        {
+          "archivo": "nivel6-luminarias-cinematica.mp4",
+          "contenido": "Cinemática 1080p · 60 s",
+          "bytes": 28507810,
+          "sha256": "39b58861cf04e2d305b69bda4db2b80edac1693d73e1de4fcb0a7aa19a460343"
+        },
+        {
+          "archivo": "nivel6-luminarias-banda-sonora.m4a",
+          "contenido": "Banda sonora · 3:00",
+          "bytes": 5792245,
+          "sha256": "27a30ecdc6288212138f2b5ac237882770b3cddec566f447b7a2a5c4258750e4"
+        },
+        {
+          "archivo": "nivel6-luminarias-fondo-4k.webp",
+          "contenido": "Fondo 4K",
+          "bytes": 1621374,
+          "sha256": "0ebe7664c570e157022c4bda7181cd07b22447e3904be279c19085ab015f6eb4"
+        },
+        {
+          "archivo": "nivel6-luminarias-textura-2k.webp",
+          "contenido": "Textura 2K",
+          "bytes": 1454612,
+          "sha256": "eb7eb3a81569162622d7ba8cd9384d6cad67fb1d94f6e52088d1fcb6991fee54"
+        }
+      ]
+    },
+    {
       "id": "arte-hd",
       "nombre": "Arte HD compartido",
       "etiqueta": "historia",
@@ -197,5 +228,6 @@
         }
       ]
     }
-  ]
+  ],
+  "totalPaquetesBytes": 228807770
 }
