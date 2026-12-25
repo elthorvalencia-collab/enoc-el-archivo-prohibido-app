@@ -317,6 +317,25 @@ body.high-contrast .hud-chip,body.high-contrast #objective{background:rgba(0,0,0
 @media(max-width:560px){#cinematic-copy{right:18px;bottom:30px}#cinematic-hero{height:52vh;max-width:72vw;opacity:.92}#cinematic-title{font-size:42px}}
 @media(max-height:500px){#cinematic-hero{height:88vh}#cinematic-copy{bottom:16px}#cinematic-title{font-size:38px}#cinematic-text{font-size:14px}}
 #panel{z-index:46}#quiz{z-index:45}#pause,#end{z-index:44}#menu{z-index:40}
+
+/* v1.3 GRANDE: paquetes, cinemáticas y galería */
+.pack-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,201,60,.35);border-radius:18px;padding:16px;margin:14px 0;text-align:left}
+.pack-card h3{margin:2px 0 6px;color:var(--gold);font-size:21px}
+.pack-meta{color:#f3e9d2;line-height:1.5;font-size:15px}
+.pack-bar{height:14px;background:rgba(0,0,0,.45);border-radius:999px;overflow:hidden;margin:10px 0}
+.pack-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2ee6a8,#ffc93c);transition:width .25s}
+.pack-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:10px}
+.pack-actions button{flex:1 1 42%;padding:13px 10px;border-radius:14px;border:2px solid var(--line);background:rgba(5,13,24,.72);color:#fff8e7;font-weight:900;font-size:15px}
+.pack-actions button.main{background:#ffc93c;color:#241203;border-color:#fff3d6}
+.pack-actions button:disabled{opacity:.45}
+.pack-status{font-weight:900;color:#7bf1b8}
+#pack-player{position:fixed;inset:0;z-index:60;background:#000;display:none;flex-direction:column}
+#pack-player.show{display:flex}
+#pack-player video,#pack-player img{flex:1;width:100%;height:100%;object-fit:contain;background:#000;min-height:0}
+#pack-player-bar{display:flex;gap:10px;align-items:center;padding:12px;background:rgba(5,13,24,.95)}
+#pack-player-title{flex:1;font-weight:900;color:#fff8e7}
+#pack-player-bar button{padding:12px 18px;border-radius:999px;background:#ffc93c;color:#241203;border:0;font-weight:1000}
+.pack-audio{width:100%;margin-top:10px}
 </style>
 </head>
 <body>
@@ -385,6 +404,7 @@ body.high-contrast .hud-chip,body.high-contrast #objective{background:rgba(0,0,0
     </div>
     <div class="menu-grid">
       <button class="menu-btn" data-panel="archivo" style="grid-column:1/3;background:linear-gradient(180deg,rgba(255,201,60,.55),rgba(160,90,10,.65));color:#2a1500;border-color:#fff3d6">🌐 ARCHIVO MUNDIAL<small style="color:#4a2c00">Documentos reales · ciencia · desclasificados oficiales</small></button>
+      <button class="menu-btn" data-panel="paquetes" style="grid-column:1/3;background:linear-gradient(180deg,rgba(46,230,168,.5),rgba(8,90,70,.65));color:#eafff6;border-color:#bff5df">🎬 PAQUETES GRANDES · v1.3<small style="color:#d8fff0">Cinemáticas 1080p · banda sonora · arte 4K · por nivel</small></button>
       <button class="menu-btn" data-panel="pasaporte">🛂 Pasaporte del Archivo<small>Sellos, reliquias y diario</small></button>
       <button class="menu-btn" data-panel="caso">📅 Caso del día<small>3 minutos · sello fechado</small></button>
       <button class="menu-btn" data-panel="mapa">🗺️ Mapa del tiempo<small>Del Génesis a hoy</small></button>
@@ -401,9 +421,16 @@ body.high-contrast .hud-chip,body.high-contrast #objective{background:rgba(0,0,0
     </div>
     <button class="big-btn secondary" id="btn-sound-menu">🔊 Sonido: SÍ</button>
     <p class="menu-foot"><b>© 2026 Héctor Valencia.</b> Todos los derechos reservados.<br>
-    Hecho con ayuda de inteligencia artificial, con respeto por tu fe y por la verdad. Las imágenes son recreaciones artísticas originales con IA, no fotografías históricas ni evidencia. Versión 1.2 ULTRA AVANZADO · Gratis en prueba. · <a href="descarga.html" style="color:var(--gold)">Descargar</a> · <a href="privacidad.html" style="color:var(--gold)">Privacidad</a> · <a href="terminos.html" style="color:var(--gold)">Términos</a></p>
+    Hecho con ayuda de inteligencia artificial, con respeto por tu fe y por la verdad. Las imágenes son recreaciones artísticas originales con IA, no fotografías históricas ni evidencia. Versión 1.3 GRANDE · paquetes 1080p/4K · Gratis en prueba. · <a href="descarga.html" style="color:var(--gold)">Descargar</a> · <a href="privacidad.html" style="color:var(--gold)">Privacidad</a> · <a href="terminos.html" style="color:var(--gold)">Términos</a></p>
   </div>
   <div id="menu-scroll-hint">⌄ Desliza para ver más opciones</div>
+</div>
+
+<!-- REPRODUCTOR DE PAQUETES v1.3 -->
+<div id="pack-player" aria-label="Cinemática del capítulo">
+  <video id="pack-video" controls playsinline preload="metadata"></video>
+  <img id="pack-img" alt="Arte HD del paquete, recreación artística original con IA" style="display:none">
+  <div id="pack-player-bar"><div id="pack-player-title"></div><button id="pack-player-skip">SALTAR ›</button><button id="pack-player-close">✕ CERRAR</button></div>
 </div>
 
 <!-- PANEL GENÉRICO -->
@@ -465,7 +492,7 @@ body.high-contrast .hud-chip,body.high-contrast #objective{background:rgba(0,0,0
 <script>
 "use strict";
 /* ============================================================
-   ENOC: EL ARCHIVO PROHIBIDO — v1.2 ULTRA AVANZADO 3D
+   ENOC: EL ARCHIVO PROHIBIDO — v1.3 GRANDE (paquetes 1080p/4K) sobre v1.2 ULTRA AVANZADO 3D
    © 2026 Héctor Valencia. Todos los derechos reservados.
    Juego original. Los relatos antiguos se resumen con palabras
    propias y con su fuente; no se copian traducciones modernas.
@@ -3306,19 +3333,147 @@ function jump(){
 const TAG_LABEL={fe:"FE",historia:"HISTORIA",ciencia:"CIENCIA",teoria:"TEORÍA SIN PRUEBA",desclasificado:"DOCUMENTO DESCLASIFICADO"};
 function tagHtml(tag){return '<span class="tag '+tag+'">'+TAG_LABEL[tag]+'</span>';}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+
+/* ============================================================
+   v1.3 GRANDE — Paquetes por nivel: cinemáticas 1080p, banda
+   sonora original y arte HD. © 2026 Héctor Valencia.
+   Descarga por partes (Wi-Fi recomendado), instalación en
+   Cache Storage, reproducción offline y borrado. En el APK
+   GRANDE los paquetes ya vienen dentro de la app.
+   Arte con IA: recreación artística, no evidencia.
+   ============================================================ */
+const PACKS=[{"id": "nivel1", "n": 1, "name": "Monte Hermón", "tag": "historia", "q": "¿Quiénes bajaron a la montaña?", "files": [{"file": "nivel1-hermon-cinematica.mp4", "label": "Cinemática 1080p · 60 s", "bytes": 30035819}, {"file": "nivel1-hermon-banda-sonora.m4a", "label": "Banda sonora · 3:00", "bytes": 5073681}, {"file": "nivel1-hermon-fondo-4k.webp", "label": "Fondo 4K", "bytes": 1738130}, {"file": "nivel1-hermon-textura-2k.webp", "label": "Textura 2K", "bytes": 945190}], "bytes": 37792820}, {"id": "nivel2", "n": 2, "name": "El Diluvio comparado", "tag": "historia", "q": "¿Un diluvio o muchos relatos?", "files": [{"file": "nivel2-diluvio-cinematica.mp4", "label": "Cinemática 1080p · 60 s", "bytes": 28274902}, {"file": "nivel2-diluvio-banda-sonora.m4a", "label": "Banda sonora · 3:00", "bytes": 5074789}, {"file": "nivel2-diluvio-fondo-4k.webp", "label": "Fondo 4K", "bytes": 1739802}, {"file": "nivel2-diluvio-textura-2k.webp", "label": "Textura 2K", "bytes": 857398}], "bytes": 35946891}, {"id": "nivel3", "n": 3, "name": "Cuevas de Qumrán", "tag": "historia", "q": "¿Qué guardaban los rollos?", "files": [{"file": "nivel3-qumran-cinematica.mp4", "label": "Cinemática 1080p · 60 s", "bytes": 29842995}, {"file": "nivel3-qumran-banda-sonora.m4a", "label": "Banda sonora · 3:00", "bytes": 5073168}, {"file": "nivel3-qumran-fondo-4k.webp", "label": "Fondo 4K", "bytes": 1696034}, {"file": "nivel3-qumran-textura-2k.webp", "label": "Textura 2K", "bytes": 969430}], "bytes": 37581627}, {"id": "nivel4", "n": 4, "name": "El canon de Etiopía", "tag": "fe", "q": "¿Por qué Enoc sigue vivo ahí?", "files": [{"file": "nivel4-etiopia-cinematica.mp4", "label": "Cinemática 1080p · 60 s", "bytes": 30473495}, {"file": "nivel4-etiopia-banda-sonora.m4a", "label": "Banda sonora · 3:00", "bytes": 5070601}, {"file": "nivel4-etiopia-fondo-4k.webp", "label": "Fondo 4K", "bytes": 2174702}, {"file": "nivel4-etiopia-textura-2k.webp", "label": "Textura 2K", "bytes": 986242}], "bytes": 38705040}, {"id": "nivel5", "n": 5, "name": "Planeta X y las eras", "tag": "ciencia", "q": "¿Qué dice la ciencia?", "files": [{"file": "nivel5-observatorio-cinematica.mp4", "label": "Cinemática 1080p · 60 s", "bytes": 31111041}, {"file": "nivel5-observatorio-banda-sonora.m4a", "label": "Banda sonora · 3:00", "bytes": 5072928}, {"file": "nivel5-observatorio-fondo-4k.webp", "label": "Fondo 4K", "bytes": 2112166}, {"file": "nivel5-observatorio-textura-2k.webp", "label": "Textura 2K", "bytes": 867882}], "bytes": 39164017}, {"id": "arte-hd", "n": 0, "name": "Arte HD compartido", "tag": "historia", "q": "Personajes y pergamino en alta resolución", "files": [{"file": "personaje-hd.webp", "label": "Investigador HD", "bytes": 261566}, {"file": "sabio-hd.webp", "label": "Sabio HD", "bytes": 505196}, {"file": "guardian-hd.webp", "label": "Guardián HD", "bytes": 685216}, {"file": "pergamino-2k.webp", "label": "Pergamino 2K", "bytes": 789356}], "bytes": 2241334}];
+const PACK_TOTAL=PACKS.reduce((a,p)=>a+p.bytes,0);
+const PACK_REMOTE="https://elthorvalencia-collab.github.io/enoc-el-archivo-prohibido-app/paquetes/";
+const PACK_CACHE="enoc-paquetes-v13";
+function packUrl(file){
+  if(location.protocol==="http:"||location.protocol==="https:") return new URL("paquetes/"+file,location.href).href;
+  return PACK_REMOTE+file;
+}
+function packLocalUrl(file){ return "paquetes/"+file; }
+function fmtMB(b){ return (b/1e6).toFixed(1).replace(".",",")+" MB"; }
+function packState(){ try{return JSON.parse(localStorage.getItem("enoc-paquetes-v13")||"{}");}catch(e){return {};} }
+function setPackState(s){ try{localStorage.setItem("enoc-paquetes-v13",JSON.stringify(s));}catch(e){} }
+async function packInstalled(p){
+  const s=packState(); if(s[p.id]) return true;
+  if(!("caches" in window)) return false;
+  try{ const c=await caches.open(PACK_CACHE);
+    for(const f of p.files){ if(!(await c.match(packUrl(f.file)))) return false; }
+    return true;
+  }catch(e){ return false; }
+}
+async function packFileUrl(file){
+  if("caches" in window){
+    try{ const c=await caches.open(PACK_CACHE); const r=await c.match(packUrl(file));
+      if(r){ const b=await r.blob(); return URL.createObjectURL(b); } }catch(e){}
+  }
+  return packUrl(file);
+}
+async function downloadPack(p,bar,status,btn){
+  btn.disabled=true; status.textContent="Descargando… usa Wi-Fi 📶";
+  try{
+    if(!("caches" in window)) throw new Error("sin caché");
+    const cache=await caches.open(PACK_CACHE);
+    let done=0;
+    for(const f of p.files){
+      const res=await fetch(packUrl(f.file));
+      if(!res.ok) throw new Error("HTTP "+res.status);
+      const reader=res.body.getReader(); const chunks=[]; let got=0;
+      for(;;){ const {done:d,value}=await reader.read(); if(d)break; chunks.push(value); got+=value.length;
+        bar.style.width=Math.min(100,Math.round((done+got)/p.bytes*100))+"%";
+        status.textContent="Descargando "+fmtMB(done+got)+" de "+fmtMB(p.bytes)+"…"; }
+      const blob=new Blob(chunks,{type:res.headers.get("content-type")||"application/octet-stream"});
+      await cache.put(packUrl(f.file),new Response(blob,{headers:{"Content-Type":blob.type}}));
+      done+=f.bytes;
+    }
+    const s=packState(); s[p.id]={at:Date.now(),bytes:p.bytes}; setPackState(s);
+    bar.style.width="100%"; status.textContent="✅ Instalado · "+fmtMB(p.bytes)+" · ya funciona sin internet";
+    toast("✅ Paquete instalado: "+p.name);
+  }catch(err){
+    status.textContent="⚠️ No se pudo descargar completo. Revisa tu internet y toca otra vez. También puedes verlo en línea con ▶ Cinemática.";
+    btn.disabled=false;
+  }
+}
+async function deletePack(p,bar,status){
+  try{ if("caches" in window){ const c=await caches.open(PACK_CACHE);
+    for(const f of p.files) await c.delete(packUrl(f.file)); } }catch(e){}
+  const s=packState(); delete s[p.id]; setPackState(s);
+  bar.style.width="0%"; status.textContent="🗑️ Borrado · espacio liberado: "+fmtMB(p.bytes);
+  toast("🗑️ Paquete borrado: "+p.name);
+}
+async function playPackVideo(p){
+  const f=p.files.find(x=>x.file.endsWith(".mp4")); if(!f)return;
+  const box=$("pack-player"),v=$("pack-video"),im=$("pack-img");
+  im.style.display="none"; v.style.display="block";
+  $("pack-player-title").textContent="🎬 Capítulo "+p.n+" · "+p.name+" — recreación artística con IA, no evidencia";
+  box.classList.add("show");
+  v.src=await packFileUrl(f.file);
+  v.onerror=()=>{ if(v.src!==packUrl(f.file)) v.src=packUrl(f.file); };
+  try{ await v.play(); }catch(e){}
+}
+async function showPackArt(p){
+  const f=p.files.find(x=>x.file.includes("fondo-4k"))||p.files.find(x=>x.file.endsWith(".webp")); if(!f)return;
+  const box=$("pack-player"),v=$("pack-video"),im=$("pack-img");
+  v.pause(); v.style.display="none"; im.style.display="block";
+  $("pack-player-title").textContent="🖼️ "+p.name+" en 4K — ampliación del arte original con IA, recreación artística";
+  box.classList.add("show");
+  im.src=await packFileUrl(f.file);
+  im.onerror=()=>{ if(im.src!==packUrl(f.file)) im.src=packUrl(f.file); };
+}
+function closePackPlayer(){
+  const v=$("pack-video"); v.pause(); v.removeAttribute("src"); v.load();
+  $("pack-img").removeAttribute("src");
+  $("pack-player").classList.remove("show");
+}
+$("pack-player-close").onclick=closePackPlayer;
+$("pack-player-skip").onclick=closePackPlayer;
+async function buildPaquetes(body){
+  body.innerHTML='<p class="lead">La versión <b>GRANDE</b>: 5 cinemáticas de capítulo en <b>1080p</b>, banda sonora original completa y arte en <b>4K</b>. Total real: <b>'+fmtMB(PACK_TOTAL)+'</b> en paquetes por nivel, para bajar por partes con <b>Wi-Fi</b>. El juego base sigue ligero y jugable sin paquetes. En el <b>APK GRANDE</b> ya vienen dentro.</p>'+
+  '<p class="lead">🎬 Arte con IA: <b>recreación artística, no evidencia</b>. Cada capítulo conserva su etiqueta de fe, historia o ciencia.</p><div id="pack-list"></div>';
+  const list=body.querySelector("#pack-list");
+  for(const p of PACKS){
+    const d=document.createElement("div"); d.className="pack-card";
+    const filesTxt=p.files.map(f=>f.label+" ("+fmtMB(f.bytes)+")").join(" · ");
+    d.innerHTML="<h3>"+(p.n?"Capítulo "+p.n+" · ":"")+esc(p.name)+"</h3>"+tagHtml(p.tag)+
+      '<p class="pack-meta"><b>'+esc(p.q)+"</b><br>"+esc(filesTxt)+"<br><b>Tamaño real: "+fmtMB(p.bytes)+'</b></p>'+
+      '<div class="pack-bar"><i></i></div><div class="pack-status">Comprobando…</div>'+
+      '<div class="pack-actions">'+
+      '<button class="main" data-act="dl">⬇️ Descargar e instalar</button>'+
+      (p.n?'<button data-act="play">▶ Cinemática</button>':'')+
+      (p.n?'<button data-act="art">🖼️ Arte 4K</button>':'<button data-act="art">🖼️ Ver arte HD</button>')+
+      '<button data-act="del">🗑️ Borrar</button></div>'+
+      (p.n?'<audio class="pack-audio" controls preload="none"></audio>':'');
+    list.appendChild(d);
+    const bar=d.querySelector(".pack-bar i"),status=d.querySelector(".pack-status");
+    const dlBtn=d.querySelector('[data-act="dl"]');
+    const audio=d.querySelector("audio");
+    if(audio){ const mf=p.files.find(x=>x.file.endsWith(".m4a"));
+      audio.title="Banda sonora original — "+p.name;
+      packFileUrl(mf.file).then(u=>{audio.src=u;}); }
+    packInstalled(p).then(inst=>{
+      if(inst){ bar.style.width="100%"; status.textContent="✅ Instalado · "+fmtMB(p.bytes)+" · funciona sin internet"; dlBtn.textContent="✅ Instalado"; dlBtn.disabled=true; }
+      else status.textContent="Sin descargar · "+fmtMB(p.bytes)+" · recomendado Wi-Fi";
+    });
+    dlBtn.onclick=()=>downloadPack(p,bar,status,dlBtn).then(()=>{ if(packState()[p.id]){dlBtn.textContent="✅ Instalado";} });
+    const playBtn=d.querySelector('[data-act="play"]'); if(playBtn) playBtn.onclick=()=>playPackVideo(p);
+    d.querySelector('[data-act="art"]').onclick=()=>showPackArt(p);
+    d.querySelector('[data-act="del"]').onclick=()=>deletePack(p,bar,status).then(()=>{dlBtn.disabled=false;dlBtn.textContent="⬇️ Descargar e instalar";});
+  }
+}
+
 let currentPanel="";
 function openPanel(name){
   currentPanel=name; audioInit(); SFX.click(); stopSpeak();
   const titles={archivo:"🌐 Archivo Mundial",mapa:"🗺️ Mapa del tiempo",detective:"🔍 Modo detective",
     simulador:"🌍 Simulador de eras",civs:"🏛️ Civilizaciones perdidas",biblioteca:"📚 Biblioteca y fuentes",
     glosario:"📖 Glosario claro",diario:"🏅 Diario de investigación",verdad:"⚖️ ¿Qué es verdad?",
-    ayuda:"🎮 Cómo jugar",ajustes:"⚙️ Ajustes",modos:"🚀 Modos extra",pasaporte:"🛂 Pasaporte del Archivo",caso:"📅 Caso del día",rutas:"🧭 Rutas Fe · Historia · Ciencia",tarjeta:"🪪 Tarjeta de hallazgo"};
+    ayuda:"🎮 Cómo jugar",ajustes:"⚙️ Ajustes",paquetes:"🎬 Paquetes grandes v1.3",modos:"🚀 Modos extra",pasaporte:"🛂 Pasaporte del Archivo",caso:"📅 Caso del día",rutas:"🧭 Rutas Fe · Historia · Ciencia",tarjeta:"🪪 Tarjeta de hallazgo"};
   $("panel-title").textContent=titles[name]||name;
   const body=$("panel-body"); body.innerHTML=""; $("panel-card").scrollTop=0;
   try{
     ({archivo:buildArchivo,mapa:buildMapa,detective:buildDetective,simulador:buildSimulador,
       civs:buildCivs,biblioteca:buildBiblioteca,glosario:buildGlosario,diario:buildDiario,
-      verdad:buildVerdad,ayuda:buildAyuda,ajustes:buildAjustes,modos:buildModos,pasaporte:buildPasaporte,caso:buildCaso,rutas:buildRutas,tarjeta:buildTarjeta}[name]||buildAyuda)(body);
+      verdad:buildVerdad,ayuda:buildAyuda,ajustes:buildAjustes,paquetes:buildPaquetes,modos:buildModos,pasaporte:buildPasaporte,caso:buildCaso,rutas:buildRutas,tarjeta:buildTarjeta}[name]||buildAyuda)(body);
   }catch(err){
     body.innerHTML='<div class="warnbox"><h3>Esta opción tuvo un tropiezo</h3><p>Toca ‹ Volver y ábrela otra vez. Tu avance sigue guardado.</p></div>';
     if(window.console)console.error("Panel "+name,err);
@@ -3846,7 +4001,7 @@ function loop(ts){
 }
 requestAnimationFrame(loop);
 window.__ENOC__={G,player,cam,startGame,openPanel,setupLevel,quitToMenu,interact,jump,ARCHIVO,LEVELS,save,gfx,setGraphics,groundYAt,DAILY_CASES,dailyIndex,todayKey,LEVEL_CASES,RELICS_INFO,stampDefs,setPhotoMode,capturePhoto,openFindingCard,makeFindingCanvas,findingData,setRoute,applyAccessibility,
-  get fragments(){return fragments;}, get guardians(){return guardians;},V12_IMG,loadV12Assets,showCinematic,hideCinematic,get layout(){return LEVEL_LAYOUTS[G.level];}};
+  get fragments(){return fragments;}, get guardians(){return guardians;},V12_IMG,loadV12Assets,showCinematic,hideCinematic,get layout(){return LEVEL_LAYOUTS[G.level];},PACKS,PACK_TOTAL,buildPaquetes,playPackVideo,closePackPlayer,downloadPack,deletePack,packInstalled};
 </script>
 <script>if("serviceWorker" in navigator&&location.protocol==="https:"){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
 
