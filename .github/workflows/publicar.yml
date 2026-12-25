@@ -1,4 +1,4 @@
-name: Publicar Enoc v1.3 GRANDE
+name: Publicar Enoc v1.4 GRANDE
 on:
   push:
     branches: [main]
@@ -18,14 +18,43 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Preparar sitio y restaurar iconos/APK firmados
+      - name: Reensamblar cinemáticas nivel 1-6 desde partes y verificar hashes
+        run: |
+          for part0 in paquetes/*.mp4.part0; do
+            mp4="${part0%.part0}"
+            cat "$part0" "$mp4.part1" > "$mp4"
+            echo "reensamblada $mp4 $(stat -c%s "$mp4") bytes"
+          done
+          python3 - <<'PY'
+          import hashlib, json, pathlib, sys
+          man = json.loads(pathlib.Path("paquetes/manifest-grande.json").read_text(encoding="utf-8"))
+          total = 0
+          for pack in man["paquetes"]:
+              for f in pack["archivos"]:
+                  p = pathlib.Path("paquetes") / f["archivo"]
+                  data = p.read_bytes()
+                  ok = len(data) == f["bytes"] and hashlib.sha256(data).hexdigest() == f["sha256"]
+                  print(("OK  " if ok else "MAL "), f["archivo"], len(data))
+                  if not ok:
+                      sys.exit(1)
+                  total += len(data)
+          assert total == man["totalPaquetesBytes"], (total, man["totalPaquetesBytes"])
+          print("total paquetes verificado:", total)
+          PY
+      - name: Reensamblar APK GRANDE v1.4 desde trozos y verificar SHA-256
+        run: |
+          cat apk-grande-partes/enoc-el-archivo-prohibido-grande.apk.part* > enoc-el-archivo-prohibido-grande.apk
+          ls -lh enoc-el-archivo-prohibido-grande.apk
+          grep 'enoc-el-archivo-prohibido-grande.apk$' apk-grande-partes/SHA256SUMS | sha256sum -c -
+      - name: Preparar sitio y restaurar iconos/APK ligero firmados
         run: |
           mkdir -p _site
           for item in index.html descarga.html privacidad.html terminos.html manifest.webmanifest sw.js LICENSE AUTORIA.md app investigacion; do cp -r "$item" _site/; done
-          mkdir -p _site/paquetes && cp paquetes/*.m4a paquetes/*.webp paquetes/manifest-grande.json _site/paquetes/ && for p in paquetes/*.mp4.part0; do cat "$p" "${p%.part0}.part1" > "_site/paquetes/$(basename "${p%.part0}")"; done && ls -lh _site/paquetes/*.mp4
+          mkdir -p _site/paquetes && cp paquetes/*.mp4 paquetes/*.m4a paquetes/*.webp paquetes/manifest-grande.json _site/paquetes/
           python3 scripts/decode-assets.py _site
-          sha256sum enoc-el-archivo-prohibido.apk | tee apk-sha256.txt
-          ls -lh enoc-el-archivo-prohibido.apk
+          sha256sum enoc-el-archivo-prohibido.apk enoc-el-archivo-prohibido-grande.apk | tee apk-sha256.txt
+          grep 'enoc-el-archivo-prohibido.apk$' apk-grande-partes/SHA256SUMS | sha256sum -c -
+          ls -lh enoc-el-archivo-prohibido.apk enoc-el-archivo-prohibido-grande.apk
       - name: Activar GitHub Pages
         uses: actions/configure-pages@v5
         with:
@@ -37,17 +66,18 @@ jobs:
       - name: Desplegar sitio
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Publicar APK Android v1.3 ligero
+      - name: Publicar APKs Android v1.4 (ligero + GRANDE)
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.3
-          name: Enoc El Archivo Prohibido v1.3 GRANDE
+          tag_name: v1.4
+          name: Enoc El Archivo Prohibido v1.4 GRANDE
           body: |
-            Descarga Android de Enoc: El Archivo Prohibido v1.3 GRANDE. APK ligero aquí; paquetes por nivel desde el juego web y APK GRANDE como asset cuando esté subido.
+            Descarga Android de Enoc: El Archivo Prohibido v1.4 GRANDE. Nuevo capítulo 6 «El Libro de las Luminarias», Archivo Mundial con 54 tarjetas (53 fuentes verificadas + guía), reto semanal sin castigo e idioma ES/EN. APK ligero aquí; APK GRANDE (enoc-el-archivo-prohibido-grande.apk, 234.598.362 bytes, con las 6 cinemáticas 1080p, banda sonora y arte 4K dentro) como asset de esta release. Paquetes también por nivel desde el juego web (228.807.770 bytes en total).
             No te creas el rumor. Abre el archivo y compruébalo jugando.
             Juego web e iPhone: https://elthorvalencia-collab.github.io/enoc-el-archivo-prohibido-app/
             © 2026 Héctor Valencia. Arte con IA: recreación artística, no evidencia.
             Gratis en prueba. SHA-256 en apk-sha256.txt adjunto.
           files: |
             enoc-el-archivo-prohibido.apk
+            enoc-el-archivo-prohibido-grande.apk
             apk-sha256.txt
