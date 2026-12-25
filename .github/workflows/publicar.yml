@@ -1,4 +1,4 @@
-name: Publicar Enoc v1.7 GRANDE FINAL
+name: Publicar Enoc v1.8 GRANDE Temporada 2
 on:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Reensamblar cinemáticas nivel 1-9 desde partes y verificar hashes
+      - name: Reensamblar cinemáticas nivel 1-10 desde partes y verificar hashes
         run: |
           for part0 in paquetes/*.mp4.part0; do
             mp4="${part0%.part0}"
@@ -41,7 +41,7 @@ jobs:
           assert total == man["totalPaquetesBytes"], (total, man["totalPaquetesBytes"])
           print("total paquetes verificado:", total)
           PY
-      - name: Reensamblar APK GRANDE v1.7 desde trozos y verificar SHA-256
+      - name: Reensamblar APK GRANDE v1.8 desde trozos y verificar SHA-256
         run: |
           cat apk-grande-partes/enoc-el-archivo-prohibido-grande.apk.part* > enoc-el-archivo-prohibido-grande.apk
           ls -lh enoc-el-archivo-prohibido-grande.apk
@@ -66,16 +66,16 @@ jobs:
       - name: Desplegar sitio
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Publicar APKs Android v1.7 (ligero + GRANDE)
+      - name: Publicar APKs Android v1.8 (ligero + GRANDE)
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.7
-          name: Enoc El Archivo Prohibido v1.7 GRANDE FINAL
+          tag_name: v1.8
+          name: Enoc El Archivo Prohibido v1.8 GRANDE Temporada 2
           body: |
-            Descarga Android de Enoc: El Archivo Prohibido v1.7 GRANDE FINAL. Capítulo 9 final «La Epístola de Enoc» (1 Enoc 91-108), ceremonia Archivo Completo con certificado de investigador, Archivo Mundial con 84 tarjetas (83 fuentes verificadas + guía), mapa de los 9 capítulos, Pregúntale al Sabio con 12 preguntas, Museo del Archivo con 9 capítulos y Ruta completa de 9, además de Expedición, diario compartible e idioma ES/EN. APK ligero (8.091.045 bytes) aquí; APK GRANDE (enoc-el-archivo-prohibido-grande.apk, 487.545.524 bytes, con las 9 cinemáticas 1080p, banda sonora y arte 4K dentro) como asset de esta release. Paquetes también por nivel desde el juego web (479.436.605 bytes en total, con Museo del Archivo sin pérdida).
+            Descarga Android de Enoc: El Archivo Prohibido v1.8 GRANDE Temporada 2. Capítulo 10 jugable «Los Secretos de Enoc» (2 Enoc: obra distinta de 1 Enoc, no canon en ninguna tradición judía ni cristiana, diez cielos de la recensión larga frente a siete de la corta, datación y origen en debate, manuscritos eslavos s. XIV-XVIII, fragmentos coptos de Qasr Ibrim y Melquisedec caps. 68-73), Liga del Archivo local semanal (sin servidor, sin premios inventados y sin castigo), ceremonia Archivo Completo Temporada 2 con certificado de 10 sellos (nombre editable solo local), Archivo Mundial con 94 tarjetas (93 fuentes verificadas + guía), mapa de los 10 capítulos, Pregúntale al Sabio con 16 preguntas (respuestas solo desde las fichas, con fuente), Museo del Archivo con 10 capítulos (carteles a pantalla completa y banda sonora, FLAC sin pérdida con el paquete Museo) y Ruta completa de 10 capítulos (maratón amable con cronómetro total y récord local, sin castigo), además de Expedición, diario compartible e idioma ES/EN. Quien terminó el capítulo 9 abre el 10 sin repetir, con su guardado intacto. APK ligero (8.893.861 bytes) aquí; APK GRANDE (enoc-el-archivo-prohibido-grande.apk, 552.463.590 bytes, con las 10 cinemáticas 1080p, banda sonora y arte 4K dentro) como asset de esta release. Paquetes también por nivel desde el juego web (543.550.496 bytes en total, con Museo del Archivo sin pérdida).
             No te creas el rumor. Abre el archivo y compruébalo jugando.
             Juego web e iPhone: https://elthorvalencia-collab.github.io/enoc-el-archivo-prohibido-app/
-            © 2026 Héctor Valencia. Arte con IA: recreación artística, no evidencia.
+            © 2026 Héctor Valencia. Arte con IA: recreación artística, no evidencia. Desclasificado no significa verdadero.
             Gratis en prueba. SHA-256 en apk-sha256.txt adjunto.
           files: |
             enoc-el-archivo-prohibido.apk
