@@ -1,8 +1,54 @@
-# Enoc: El Archivo Prohibido — v1.6 GRANDE
+# Enoc: El Archivo Prohibido — v1.7 GRANDE FINAL
 
 **© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
 
 > **No te creas el rumor. Abre el archivo y compruébalo jugando.**
+
+## Qué cambió en v1.7 GRANDE FINAL (capítulo 9 · La Epístola)
+
+- **Capítulo 9 final jugable «La Epístola de Enoc»** (1 Enoc 91-108):
+  camino de las diez semanas con diez puertas de luz, mesa del escriba
+  y cuna luminosa, Sabio, 4 guardianes y jefe «Centinela de la Carta
+  Sellada», 5 fragmentos, 2 mecanismos («Mesa del escriba» y «Rueda
+  de las diez semanas»), tablillas, quiz honesto (al menos cinco
+  piezas del siglo II a.C.; semanas simbólicas, ni 343 ni 490 años
+  exactos; el nacimiento luminoso de Noé no está en Génesis), reliquia
+  «Carta de las Diez Semanas» ligada a la ficha real de 4Q212 (Brill /
+  Stuckenbruck) y «Sello de la Epístola» en el Pasaporte. Guardado
+  compatible: quien terminó el nivel 8 en v1.6 entra al 9 sin repetir,
+  con sellos, récords y reliquias intactos.
+- **Ceremonia «Archivo Completo» + certificado de investigador**: al
+  sellar los 9 capítulos, tarjeta 1080×1350 con nombre editable solo
+  local (sin enviar datos), los 9 sellos y la fecha, lista para
+  compartir si el jugador quiere.
+- **Archivo Mundial 84 tarjetas** (83 fuentes verificadas + guía): 10
+  fichas nuevas (Epístola en CCEL, cinco documentos en Durham
+  University, Apocalipsis de las Semanas en Brill y 4Q212, Génesis
+  Apócrifo del Museo de Israel, Jubileos latino en palimpsesto,
+  Génesis 6 en USCCB y desclasificados NARA/The National Archives),
+  cada una con qué prueba y qué NO prueba. Desclasificado no significa
+  verdadero; Nibiru sigue sin base y el Planeta Nueve es una hipótesis
+  lejana.
+- **🗺️ Mapa de los 9 capítulos**: el viaje completo por la línea del
+  libro, con el detalle honesto de que las Parábolas (37-71) van antes
+  que las Luminarias (72-82) en 1 Enoc. **🏆 Archivo Completo**:
+  resumen de sellos y récords, ceremonia y certificado.
+- **🧙 Pregúntale al Sabio**: 12 preguntas guiadas (+4 del capítulo 9),
+  respuestas solo desde las fichas, citando etiqueta e institución.
+  **🏛️ Museo del Archivo** con 9 carteles y banda por capítulo (FLAC
+  sin pérdida con el paquete Museo; m4a con el paquete del nivel).
+  **🏁 Ruta completa** encadena los 9 capítulos sellados, sin castigo.
+- **Paquetes 479.436.605 bytes** (9 niveles + Museo + arte HD):
+  paquete nivel 9 = 33.981.980 B y extra Museo = 17.913.347 B
+  (cartel 9 + banda FLAC 9); Museo completo = 147.600.570 B.
+  Cinemáticas 1080p 60 s, banda sonora original 3:00 y arte 4K por
+  nivel; arte IA etiquetado recreación, no evidencia. APK ligero
+  8.091.045 B y APK GRANDE 008.091.045 B, versionCode 17 / versionName 1.7,
+  misma llave fija fuera del repo.
+- Intro oficial Héctor Valencia v22.4 intacta. Gratis en prueba.
+  QA v1.7 95/95 PASS (toque real 360×800 y 800×360, consola limpia).
+
+## Historial v1.6 GRANDE
 
 ## Qué cambió en v1.6 GRANDE (capítulo 8 · Sueños)
 

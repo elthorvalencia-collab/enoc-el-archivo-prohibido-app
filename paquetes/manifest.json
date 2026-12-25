@@ -1,14 +1,14 @@
 {
  "project": "Enoc: El Archivo Prohibido",
- "version": "1.6 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
+ "version": "1.7 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
  "copyright": "© 2026 Héctor Valencia",
- "status": "local v1.6 completa, sin publicar; paquetes reales en manifest-grande.json",
+ "status": "local v1.7 completa, sin publicar; paquetes reales en manifest-grande.json",
  "snapshotNote": "Bytes y hashes exactos al cerrar v1.2. index.html es un solo archivo completo: fondos HD y arte v1.2 incrustados en data URI para abrir como archivo local sin canvas contaminado. assets-hd/ y assets-v12/ son la fuente para paquetes por nivel y NO se cuentan dos veces en el peso instalado.",
  "playableNow": {
   "path": "index.html",
-  "bytes": 8254268,
-  "sha256": "66fbe83f2026434f36f7cbade9b52661bd4e459604e5a644fbe232edbf7b878a",
-  "note": "Archivo único completo v1.6: 8 capítulos, Archivo Mundial 74, fondos HD y arte incrustados. Paquetes grandes aparte (manifest-grande.json)."
+  "bytes": 9164406,
+  "sha256": "ef28de1f9769818520c629a7da2cfbb1f6677bd86d971c6fcf0529eebd27dab6",
+  "note": "Archivo único completo v1.7: 9 capítulos, Archivo Mundial 84, mapa de los 9 capítulos, Archivo Completo con certificado, fondos HD y arte incrustados. Paquetes grandes aparte (manifest-grande.json)."
  },
  "alphaMethod": "Fondo negro conectado desde los bordes (canal max<=8, 4-conectado) + cierre morfológico r=9 solo donde hay color (croma>=4 o max>=10) para tapar agujeros en ropa oscura + feather por zonas: banda estrecha 5px/curva dura en ropa y pies, banda ancha 16px/curva suave solo en brillo (farol del personaje, gema del Sabio); interior alpha=255 forzado. Guardián: banda 14px uniforme (alas/humo). Limitación honesta: el bolsillo negro encerrado entre báculo y capa del personaje queda opaco (quitarlo con umbral global agujerea la túnica, probado); invisible sobre escenas oscuras.",
  "assetsV12": {
@@ -506,8 +506,8 @@
   "botonesToqueReal": "266/266 PASS vertical 360x800 y horizontal 800x360 (pruebas/qa-botones-v12-registro.md)",
   "funcional": "24/24 PASS, 5 niveles, quiz, victoria, gráficos, Archivo 44, caso, tarjeta, foto, consola limpia (pruebas/qa-v12-resultados.json)"
  },
- "v16Grande": {
-  "totalPaquetesBytes": 427541278,
+ "v17Grande": {
+  "totalPaquetesBytes": 479436605,
   "paquetes": [
    {
     "id": "nivel1",
@@ -726,6 +726,33 @@
     ]
    },
    {
+    "id": "nivel9",
+    "nombre": "La Epístola de Enoc",
+    "bytes": 33981980,
+    "archivos": [
+     {
+      "archivo": "nivel9-epistola-cinematica.mp4",
+      "bytes": 25369929,
+      "sha256": "1e85c970940ac748250793373c99ae2b60bdaffafafdda30dcb02c375c23166e"
+     },
+     {
+      "archivo": "nivel9-epistola-banda-sonora.m4a",
+      "bytes": 5793263,
+      "sha256": "daf73323df8c9a580158f4a4f93283967318f13622c19ae82d5669245c67a305"
+     },
+     {
+      "archivo": "nivel9-epistola-fondo-4k.webp",
+      "bytes": 1436092,
+      "sha256": "ae1fe473f83195add3b278cb1e8e0db5543bf25585442b7ce61207382abb22ee"
+     },
+     {
+      "archivo": "nivel9-epistola-textura-2k.webp",
+      "bytes": 1382696,
+      "sha256": "f842d4c0e72a759bb112a0d57efad10645198cedfcd100903e808870800d0abe"
+     }
+    ]
+   },
+   {
     "id": "arte-hd",
     "nombre": "Arte HD compartido",
     "bytes": 2241334,
@@ -755,7 +782,7 @@
    {
     "id": "museo",
     "nombre": "Museo del Archivo (sin pérdida + carteles)",
-    "bytes": 129687223,
+    "bytes": 147600570,
     "archivos": [
      {
       "archivo": "cartel-capitulo1-hermon.png",
@@ -836,6 +863,16 @@
       "archivo": "nivel8-suenos-banda-sonora.flac",
       "bytes": 17589280,
       "sha256": "359e0628986ac45c0a90ebf9f7c62f35d222530f73996bacefb7a6e0b24321fe"
+     },
+     {
+      "archivo": "cartel-capitulo9-epistola.png",
+      "bytes": 1540025,
+      "sha256": "b8976de199cba97d31778e9e188cf3b592e7407fe2579f5c8676c103965a57dd"
+     },
+     {
+      "archivo": "nivel9-epistola-banda-sonora.flac",
+      "bytes": 16373322,
+      "sha256": "0d0842a1a3fb8289f4929a8cd36d142255ff4372799a09cb10a90529e13e0f31"
      }
     ]
    }

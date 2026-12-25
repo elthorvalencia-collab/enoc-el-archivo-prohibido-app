@@ -1,7 +1,7 @@
 # Enoc: El Archivo Prohibido — Fuentes verificadas
 
-**Fecha de consulta:** 2026-12-24  
-**Fichas verificadas:** 73  
+**Fecha de consulta:** 2026-12-25 (fichas v1.7); base 2026-12-24  
+**Fichas verificadas:** 83  
 **Uso:** expediente para integrar en la app. No es el texto de la app ni una publicación.
 
 ## Método
@@ -59,8 +59,8 @@
 
 ## Resumen del expediente
 
-- Por categoría: Enoc y manuscritos: 8, Mesopotamia y diluvio: 7, Ciencia de eras: 8, Civilizaciones y colapsos: 7, Archivos públicos y desclasificados: 13, Acceso abierto: 5, El Libro de las Luminarias: 10, El Libro de las Parábolas y el juicio: 8, El Libro de los Sueños y el Apocalipsis Animal: 7
-- Por etiqueta: HISTORIA: 37, FE: 4, CIENCIA: 18, TEORÍA SIN PRUEBA: 1, DOCUMENTO DESCLASIFICADO: 13
+- Por categoría: Enoc y manuscritos: 8, Mesopotamia y diluvio: 7, Ciencia de eras: 8, Civilizaciones y colapsos: 7, Archivos públicos y desclasificados: 16, Acceso abierto: 5, El Libro de las Luminarias: 10, El Libro de las Parábolas y el juicio: 8, El Libro de los Sueños y el Apocalipsis Animal: 7, La Epístola de Enoc: 7
+- Por etiqueta: HISTORIA: 43, FE: 5, CIENCIA: 18, TEORÍA SIN PRUEBA: 1, DOCUMENTO DESCLASIFICADO: 16
 
 ## Fichas verificadas
 
@@ -850,3 +850,38 @@ Integradas al Archivo Mundial (73 fichas + guía = 74 tarjetas). Mismo esquema d
 - **[DOCUMENTO DESCLASIFICADO] NSA: su lista oficial de liberaciones FOIA, con los archivos ovni** — National Security Agency / Central Security Service (NSA/CSS). https://www.nsa.gov/Helpful-Links/NSA-FOIA/Declassification-Transparency-Initiatives/FOIA-Reports-and-Releases/FOIA-Reports-and-Releases-List/
   - Prueba: Que la NSA liberó oficialmente por FOIA un conjunto de documentos sobre ovnis y que su índice permite localizar cada uno con su fecha de subida.
   - No prueba: No prueba que lo afirmado en esos papeles sea verdad: incluye recortes, cartas y opiniones de terceros. Desclasificado prueba liberación oficial, no veracidad.
+
+## Fichas v1.7 — La Epístola de Enoc y desclasificados (2026-12-25)
+
+Integradas al Archivo Mundial (83 fichas + guía = 84 tarjetas). Mismo esquema de 13 campos que las fichas v1.6; 0 URLs duplicadas contra las 73 anteriores. Desclasificado no significa verdadero; Nibiru sigue sin base y el Planeta Nueve es hipótesis lejana.
+
+- **[HISTORIA] La Sección V de 1 Enoc (91-108) en la traducción de R. H. Charles** — Christian Classics Ethereal Library (CCEL); edición de R. H. Charles, Oxford Clarendon Press. https://www.ccel.org/c/charles/otpseudepig/enoch/ENOCH_5.HTM
+  - Prueba: Que el bloque final 91-108 existe con exhortaciones, ayes, el Apocalipsis de las Semanas desordenado en dos mitades, el nacimiento de Noé y un apéndice, y cuál es su contenido narrativo.
+  - No prueba: No prueba que Enoc histórico escribiera esto ni que el nacimiento luminoso de Noé ocurriera literalmente: es literatura apocalíptica de exhortación, y la traducción de Charles es una versión, no el original arameo.
+- **[HISTORIA] 1 Enoc 91-108 no es un solo texto: son al menos cinco documentos del siglo II a.C.** — Durham University — Bill Bryson Library, catálogo bibliotecario; comentario de Loren T. Stuckenbruck, Walter de Gruyter. https://discover.durham.ac.uk/discovery/fulldisplay?vid=44DUR_INST:VU1&docid=alma991010083492307366&context=L
+  - Prueba: Que la academia trata 91-108 como una colección de piezas del siglo II a.C. unidas después, no como una carta única escrita de una sentada.
+  - No prueba: No prueba la fecha exacta de cada pieza ni que el orden propuesto sea el único posible: es la estructura de un comentario académico, discutible en detalles.
+- **[HISTORIA] El Apocalipsis de las Semanas: la historia en diez épocas, según Brill** — Brill — capítulo de Loren T. Stuckenbruck en volumen académico de acceso abierto. https://brill.com/downloadpdf/display/book/9789004443280/BP000011.pdf
+  - Prueba: Que el esquema de diez semanas es una periodización deliberada de la historia, que 4Q212 confirmó el orden de sus dos mitades y que su fecha probable ronda la crisis previa a la revuelta macabea.
+  - No prueba: No prueba que las semanas sean periodos iguales medibles ni que predigan fechas futuras: el autor elige unos pocos hechos con intención exhortativa, y la fecha anterior a 167 a.C. se presenta como probable, no cerrada.
+- **[HISTORIA] 4Q212 y las semanas simbólicas: ni 343 ni 490 años exactos** — Uniwersytet Kardynała Stefana Wyszyńskiego w Warszawie — repositorio dLibra. https://dlibra.kul.pl/Content/26307/ABL_2009_02_Qumran_009.pdf
+  - Prueba: Que 4Q212 es el testigo arameo de Qumrán para el Apocalipsis de las Semanas y que un especialista defiende leer sus semanas como épocas simbólicas ligadas a su contexto político-religioso.
+  - No prueba: No prueba que el texto saliera de la corte hasmonea ni una fecha cerrada de composición: el propio artículo lo plantea como afinidad e hipótesis, y otros especialistas fechan la obra antes de la revuelta macabea.
+- **[HISTORIA] Génesis Apócrifo: la única copia, de fines del siglo I a.C., en el Museo de Israel** — The Israel Museum, Jerusalem — Santuario del Libro. https://www.imj.org.il/en/exhibitions/genesis-retold-0
+  - Prueba: Que el Génesis Apócrifo existe como rollo único de fines del siglo I a.C. hallado en 1947 y que reelabora Génesis 6-15, incluido el Noé posterior al diluvio.
+  - No prueba: No prueba que sus añadidos sean hechos históricos ni que copie a 1 Enoc o al revés: la ficha del museo da el objeto y su alcance, y la relación exacta entre ambas obras se discute en la literatura académica.
+- **[HISTORIA] Jubileos en latín: un palimpsesto del siglo V borrado y reescrito** — St. Mary's University — Jubilees Palimpsest Project; manuscrito en Biblioteca Ambrosiana. https://jubilees.stmarytx.edu/Hanneken_2019_BookJubileesLatin.html
+  - Prueba: Que Jubileos circuló completo en latín en la Europa del siglo V, que su transmisión pasó por griego y que un manuscrito borrado puede seguir dando datos con imagen espectral.
+  - No prueba: No prueba que el latino sea el mejor testigo en todo: trae errores de copista y huecos, y la tradición etiópica se describe como notablemente fiable en comparación.
+- **[FE] Génesis 6 leído desde la fe católica: Noé justo en medio de la corrupción** — United States Conference of Catholic Bishops (USCCB). https://bible.usccb.org/bible/genesis/6
+  - Prueba: Cómo una tradición de fe lee hoy Génesis 6: Noé justo y alianza, reconociendo a la vez el carácter legendario y compuesto del relato.
+  - No prueba: No prueba históricamente a los nefilim ni un diluvio mundial literal, y no incluye el nacimiento luminoso de Noé: ese añadido está en 1 Enoc, no en Génesis.
+- **[DOCUMENTO DESCLASIFICADO] NARA: las películas de los informes Roswell, globos e entrevistas, 1946-1996** — National Archives and Records Administration (NARA) — National Archives Catalog. https://catalog.archives.gov/id/566658
+  - Prueba: Que la Fuerza Aérea reunió y el archivo nacional custodia películas de globos de gran altitud y entrevistas para sus informes oficiales sobre Roswell.
+  - No prueba: No prueba un choque extraterrestre ni cuerpos recuperados: una entrevista archivada prueba que alguien declaró eso, y una película de globos prueba pruebas de globos. Desclasificado no significa verdadero.
+- **[DOCUMENTO DESCLASIFICADO] NARA: descargas masivas de registros UAP de muchas agencias** — National Archives and Records Administration (NARA). https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download
+  - Prueba: Que existe un punto oficial único para bajar en masa los registros UAP ya liberados y catalogados, con sus metadatos, y qué parte sigue solo en sala.
+  - No prueba: No prueba que ningún caso sea extraterrestre: bajar un archivo prueba que una agencia lo guardó y lo liberó, no que su contenido sea verdad. No identificado no significa alienígena.
+- **[DOCUMENTO DESCLASIFICADO] Reino Unido: detrás del escritorio OVNI, sin equipos secretos tipo X-Files** — The National Archives / Ministry of Defence. https://cdn.nationalarchives.gov.uk/documents/ufo-files-reveal-behind-the-scenes-of-the-ufo-desk.pdf
+  - Prueba: Cómo funcionaba por dentro la oficina británica que recibía reportes OVNI y que sus propios papeles negaban evidencia sólida de naves alienígenas.
+  - No prueba: No prueba visitas alienígenas ni un ocultamiento de tecnología: que un informe especule sobre motivos o armas posibles no lo convierte en hecho. Desclasificado no significa verdadero.

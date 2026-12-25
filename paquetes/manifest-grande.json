@@ -1,8 +1,8 @@
 {
  "project": "Enoc: El Archivo Prohibido",
- "version": "1.6 GRANDE",
+ "version": "1.7 GRANDE",
  "copyright": "© 2026 Héctor Valencia",
- "nota": "Paquetes reales sin relleno: 8 cinemáticas 1080p 60 s, banda sonora 3:00, arte HD/4K y Museo del Archivo (8 bandas FLAC sin pérdida + 8 carteles de capítulo). Arte IA = recreación artística, no evidencia. Las cinemáticas viajan en el repo en partes .part0/.part1 (16.000.000 B) y se reensamblan en GitHub Actions.",
+ "nota": "Paquetes reales sin relleno: 9 cinemáticas 1080p 60 s, banda sonora 3:00, arte HD/4K y Museo del Archivo (9 bandas FLAC sin pérdida + 9 carteles de capítulo). Arte IA = recreación artística, no evidencia. Las cinemáticas viajan en el repo en partes .part0/.part1 (16.000.000 B) y se reensamblan en GitHub Actions.",
  "paquetes": [
   {
    "id": "nivel1",
@@ -261,6 +261,38 @@
    "bytes": 40090564
   },
   {
+   "id": "nivel9",
+   "nombre": "La Epístola de Enoc",
+   "etiqueta": "historia",
+   "bytes": 33981980,
+   "archivos": [
+    {
+     "archivo": "nivel9-epistola-cinematica.mp4",
+     "contenido": "Cinemática 1080p · 60 s",
+     "bytes": 25369929,
+     "sha256": "1e85c970940ac748250793373c99ae2b60bdaffafafdda30dcb02c375c23166e"
+    },
+    {
+     "archivo": "nivel9-epistola-banda-sonora.m4a",
+     "contenido": "Banda sonora · 3:00",
+     "bytes": 5793263,
+     "sha256": "daf73323df8c9a580158f4a4f93283967318f13622c19ae82d5669245c67a305"
+    },
+    {
+     "archivo": "nivel9-epistola-fondo-4k.webp",
+     "contenido": "Fondo 4K",
+     "bytes": 1436092,
+     "sha256": "ae1fe473f83195add3b278cb1e8e0db5543bf25585442b7ce61207382abb22ee"
+    },
+    {
+     "archivo": "nivel9-epistola-textura-2k.webp",
+     "contenido": "Textura 2K",
+     "bytes": 1382696,
+     "sha256": "f842d4c0e72a759bb112a0d57efad10645198cedfcd100903e808870800d0abe"
+    }
+   ]
+  },
+  {
    "id": "arte-hd",
    "nombre": "Arte HD compartido",
    "etiqueta": "historia",
@@ -296,7 +328,7 @@
    "id": "museo",
    "nombre": "Museo del Archivo (sin pérdida + carteles)",
    "etiqueta": "historia",
-   "bytes": 129687223,
+   "bytes": 147600570,
    "archivos": [
     {
      "archivo": "cartel-capitulo1-hermon.png",
@@ -393,9 +425,21 @@
      "contenido": "Banda sonora sin pérdida FLAC · 3:00",
      "bytes": 17589280,
      "sha256": "359e0628986ac45c0a90ebf9f7c62f35d222530f73996bacefb7a6e0b24321fe"
+    },
+    {
+     "archivo": "cartel-capitulo9-epistola.png",
+     "contenido": "Cartel de capítulo 1080×1350",
+     "bytes": 1540025,
+     "sha256": "b8976de199cba97d31778e9e188cf3b592e7407fe2579f5c8676c103965a57dd"
+    },
+    {
+     "archivo": "nivel9-epistola-banda-sonora.flac",
+     "contenido": "Banda sonora sin pérdida FLAC · 3:00",
+     "bytes": 16373322,
+     "sha256": "0d0842a1a3fb8289f4929a8cd36d142255ff4372799a09cb10a90529e13e0f31"
     }
    ]
   }
  ],
- "totalPaquetesBytes": 427541278
+ "totalPaquetesBytes": 479436605
 }
