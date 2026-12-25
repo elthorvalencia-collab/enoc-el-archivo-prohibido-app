@@ -1,4 +1,4 @@
-name: Publicar Enoc v1.4 GRANDE
+name: Publicar Enoc v1.5 GRANDE
 on:
   push:
     branches: [main]
@@ -18,7 +18,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Reensamblar cinemáticas nivel 1-6 desde partes y verificar hashes
+      - name: Reensamblar cinemáticas nivel 1-7 desde partes y verificar hashes
         run: |
           for part0 in paquetes/*.mp4.part0; do
             mp4="${part0%.part0}"
@@ -41,7 +41,7 @@ jobs:
           assert total == man["totalPaquetesBytes"], (total, man["totalPaquetesBytes"])
           print("total paquetes verificado:", total)
           PY
-      - name: Reensamblar APK GRANDE v1.4 desde trozos y verificar SHA-256
+      - name: Reensamblar APK GRANDE v1.5 desde trozos y verificar SHA-256
         run: |
           cat apk-grande-partes/enoc-el-archivo-prohibido-grande.apk.part* > enoc-el-archivo-prohibido-grande.apk
           ls -lh enoc-el-archivo-prohibido-grande.apk
@@ -50,7 +50,7 @@ jobs:
         run: |
           mkdir -p _site
           for item in index.html descarga.html privacidad.html terminos.html manifest.webmanifest sw.js LICENSE AUTORIA.md app investigacion; do cp -r "$item" _site/; done
-          mkdir -p _site/paquetes && cp paquetes/*.mp4 paquetes/*.m4a paquetes/*.webp paquetes/manifest-grande.json _site/paquetes/
+          mkdir -p _site/paquetes && cp paquetes/*.mp4 paquetes/*.m4a paquetes/*.webp paquetes/*.flac paquetes/*.png paquetes/manifest-grande.json _site/paquetes/
           python3 scripts/decode-assets.py _site
           sha256sum enoc-el-archivo-prohibido.apk enoc-el-archivo-prohibido-grande.apk | tee apk-sha256.txt
           grep 'enoc-el-archivo-prohibido.apk$' apk-grande-partes/SHA256SUMS | sha256sum -c -
@@ -66,13 +66,13 @@ jobs:
       - name: Desplegar sitio
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Publicar APKs Android v1.4 (ligero + GRANDE)
+      - name: Publicar APKs Android v1.5 (ligero + GRANDE)
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.4
-          name: Enoc El Archivo Prohibido v1.4 GRANDE
+          tag_name: v1.5
+          name: Enoc El Archivo Prohibido v1.5 GRANDE
           body: |
-            Descarga Android de Enoc: El Archivo Prohibido v1.4 GRANDE. Nuevo capítulo 6 «El Libro de las Luminarias», Archivo Mundial con 54 tarjetas (53 fuentes verificadas + guía), reto semanal sin castigo e idioma ES/EN. APK ligero aquí; APK GRANDE (enoc-el-archivo-prohibido-grande.apk, 234.598.362 bytes, con las 6 cinemáticas 1080p, banda sonora y arte 4K dentro) como asset de esta release. Paquetes también por nivel desde el juego web (228.807.770 bytes en total).
+            Descarga Android de Enoc: El Archivo Prohibido v1.5 GRANDE. Nuevo capítulo 7 «El Libro de las Parábolas», Archivo Mundial con 64 tarjetas (63 fuentes verificadas + guía), Expedición contrarreloj amable con récords, diario compartible e idioma ES/EN. APK ligero aquí; APK GRANDE (enoc-el-archivo-prohibido-grande.apk, 374.834.792 bytes, con las 7 cinemáticas 1080p, banda sonora y arte 4K dentro) como asset de esta release. Paquetes también por nivel desde el juego web (368.258.582 bytes en total, con Museo del Archivo sin pérdida).
             No te creas el rumor. Abre el archivo y compruébalo jugando.
             Juego web e iPhone: https://elthorvalencia-collab.github.io/enoc-el-archivo-prohibido-app/
             © 2026 Héctor Valencia. Arte con IA: recreación artística, no evidencia.
