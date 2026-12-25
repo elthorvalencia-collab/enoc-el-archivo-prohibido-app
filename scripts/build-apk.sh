@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compila y firma el APK v1.4 GRANDE (versionCode 14) (INCLUDE_PACKAGES=1 incluye paquetes/ dentro del APK) sin Gradle: aapt2 + javac + d8 + zipalign + apksigner.
+# Compila y firma el APK v1.5 GRANDE (versionCode 15) (INCLUDE_PACKAGES=1 incluye paquetes/ dentro del APK) sin Gradle: aapt2 + javac + d8 + zipalign + apksigner.
 # © 2026 Héctor Valencia. La llave vive fuera del repo (keys/ local, jamás se sube);
 # nunca se imprime la contraseña. Uso:
 #   KEYSTORE=$PWD/keys/enoc.keystore KEY_PASS_FILE=$PWD/keys/pass.txt scripts/build-apk.sh
@@ -32,7 +32,7 @@ done
 if [ "${INCLUDE_PACKAGES:-0}" = "1" ] && [ -d "$ROOT/paquetes" ]; then
   mkdir -p "$WORK/assets/paquetes"
   # Solo medios y manifiesto grande; sin docs viejos ni subcarpetas
-  cp "$ROOT"/paquetes/*.mp4 "$ROOT"/paquetes/*.m4a "$ROOT"/paquetes/*.webp "$WORK/assets/paquetes/"
+  cp "$ROOT"/paquetes/*.mp4 "$ROOT"/paquetes/*.m4a "$ROOT"/paquetes/*.webp "$ROOT"/paquetes/*.flac "$ROOT"/paquetes/*.png "$WORK/assets/paquetes/"
   cp "$ROOT/paquetes/manifest-grande.json" "$WORK/assets/paquetes/" 2>/dev/null || true
   echo "Paquetes GRANDES incluidos en el APK"
 fi

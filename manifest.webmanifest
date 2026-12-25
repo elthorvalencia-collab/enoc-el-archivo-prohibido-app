@@ -1,7 +1,7 @@
 {
  "name": "Enoc: El Archivo Prohibido",
  "short_name": "Enoc",
- "description": "No te creas el rumor. Abre el archivo y compruébalo jugando. v1.4 GRANDE: 6 capítulos, Archivo Mundial 54, reto semanal, ES/EN. © 2026 Héctor Valencia",
+ "description": "No te creas el rumor. Abre el archivo y compruébalo jugando. v1.5 GRANDE: 7 capítulos, Archivo Mundial 64, Expedición, ES/EN. © 2026 Héctor Valencia",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",

@@ -1,6 +1,6 @@
 {
   "project": "Enoc: El Archivo Prohibido",
-  "version": "1.4 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
+  "version": "1.5 GRANDE (plan histórico v1.2; vigente: manifest-grande.json)",
   "copyright": "© 2026 Héctor Valencia",
   "status": "local v1.4 completa, sin publicar; paquetes reales en manifest-grande.json",
   "snapshotNote": "Bytes y hashes exactos al cerrar v1.2. index.html es un solo archivo completo: fondos HD y arte v1.2 incrustados en data URI para abrir como archivo local sin canvas contaminado. assets-hd/ y assets-v12/ son la fuente para paquetes por nivel y NO se cuentan dos veces en el peso instalado.",

@@ -1,4 +1,33 @@
-# Enoc: El Archivo Prohibido — v1.4 GRANDE
+# Enoc: El Archivo Prohibido — v1.5 GRANDE
+
+**© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
+
+> **No te creas el rumor. Abre el archivo y compruébalo jugando.**
+
+## Qué cambió en v1.5 GRANDE (capítulo 7 · Parábolas)
+
+- **Capítulo 7 jugable «El Libro de las Parábolas»** (1 Enoc 37-71):
+  sala de tronos sobre nubes, Sabio, guardianes y jefe «Centinela de
+  los Tronos», 5 fragmentos, 2 mecanismos, tablillas, quiz honesto
+  (conservado en ge'ez etíope, ausente en Qumrán, datación en debate,
+  Hijo del Hombre desde Daniel 7), reliquia «Códice de las Parábolas»
+  ligada a la ficha real del códice etíope s. XV (British Library
+  EAP286) y «Sello de las Parábolas» en el Pasaporte. Guardado
+  compatible: quien terminó el nivel 6 entra al 7 sin repetir.
+- **Archivo Mundial 64 tarjetas** (63 fuentes verificadas + guía): 10
+  fichas nuevas (Parábolas/manuscritos etíopes, Daniel 7, 11QMelquisedec,
+  Rollo de la Guerra, Cantos del Sábado y desclasificados NSA/UK),
+  cada una con qué prueba y qué NO prueba.
+- **Expedición**: contrarreloj amable por capítulo ya sellado, sin
+  castigo, con tabla local de mejores tiempos/puntos.
+- **Diario exportable/compartible** como tarjeta (imagen + resumen).
+- **Paquetes 368.258.582 bytes** (7 niveles + arte HD): cinemáticas
+  1080p 60 s, banda sonora original 3:00 y arte 4K por nivel, arte IA
+  etiquetado recreación. APK ligero 6.563.237 B y APK GRANDE
+  374.834.792 B, versionCode 15, misma llave fija fuera del repo.
+- Intro oficial Héctor Valencia v22.4 intacta. Gratis en prueba.
+
+## Historial v1.4 GRANDE
 
 **© 2026 Héctor Valencia.** App-juego 3D original de aventura e investigación.
 

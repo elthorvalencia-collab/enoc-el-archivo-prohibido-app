@@ -1,7 +1,7 @@
 # Enoc: El Archivo Prohibido — Fuentes verificadas
 
 **Fecha de consulta:** 2026-12-24  
-**Fichas verificadas:** 53  
+**Fichas verificadas:** 63  
 **Uso:** expediente para integrar en la app. No es el texto de la app ni una publicación.
 
 ## Método
@@ -782,3 +782,36 @@ Integradas al Archivo Mundial (53 fichas + guía = 54 tarjetas). URLs limpias de
 - **[CIENCIA] Gaia de la ESA: el mapa moderno de casi dos mil millones de estrellas** — European Space Agency (ESA). https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-factsheet
   - Prueba: Que la astronomía moderna mide miles de millones de estrellas con instrumentos espaciales, muy lejos de las listas a ojo desnudo de la antigüedad.
   - No prueba: No prueba que los antiguos conocieran estas distancias ni que las estrellas decidan el destino de las personas.
+
+## Fichas v1.5 — El Libro de las Parábolas y desclasificados (2026-12-24)
+
+- **[HISTORIA] Enoc y Jubileos en un códice etíope del siglo XV (EAP286/1/1/409)** — British Library — Endangered Archives Programme; original en Institute of Ethiopian Studies, University of Addis Ababa. https://searcharchives.bl.uk/catalog/040-002902149
+  - Prueba: Que hacia el siglo XV en Etiopía se copiaban juntos Enoc y Jubileos en ge'ez, en pergamino, y que ese códice sobrevive y está digitalizado.
+  - No prueba: La ficha no detalla capítulo por capítulo esta copia ni prueba que las Parábolas se compusieran en el siglo XV: la fecha es de la copia, no de la composición, y tampoco valida literalmente los relatos.
+- **[HISTORIA] Princeton: la gran colección etíope de las Américas, con Enoc** — Princeton University — Princeton University Library, Rare Books and Special Collections. https://www.princeton.edu/news/2019/03/19/priests-scholars-gather-celebrate-princetons-ethiopian-manuscripts
+  - Prueba: Que Enoc se siguió copiando en Etiopía durante siglos como parte de una tradición manuscrita cristiana viva, hoy catalogada y en parte digitalizada en una universidad.
+  - No prueba: No prueba que cada copia sea antigua ni que el texto no cambiara al copiarse; tampoco convierte en historia literal lo narrado en las Parábolas.
+- **[HISTORIA] La estructura de las Parábolas: tres parábolas y la subida de Enoc (37-71)** — Project MUSE — Johns Hopkins University Press. https://muse.jhu.edu/book/46003/
+  - Prueba: La división interna aceptada por la investigación: tres parábolas entre los capítulos 38 y 69, con marco en 37 y cierre en 70-71.
+  - No prueba: Un índice moderno no prueba autoría del Enoc bíblico ni fecha exacta de composición; es la organización que los especialistas dan hoy al texto conservado en etiópico.
+- **[HISTORIA] El enigma de Qumrán: las Parábolas no aparecieron en las cuevas** — The Orion Center for the Study of the Dead Sea Scrolls and Associated Literature, Hebrew University of Jerusalem. https://orion-bibliography.huji.ac.il/index.php/node/52639
+  - Prueba: Que la ausencia de fragmentos de las Parábolas en Qumrán es un dato real del registro publicado y que la datación sigue debatida entre especialistas.
+  - No prueba: La ausencia en unas cuevas no prueba por sí sola que el texto no existiera en ningún lugar ni fija una fecha única; es un argumento que se combina con lengua, ideas y calendario.
+- **[FE] Daniel 7: uno como un hijo de hombre viene con las nubes** — Brigham Young University — Religious Studies Center, Religious Educator. https://rsc.byu.edu/vol-24-no-1-2023/one-like-son-man-came-clouds-heaven
+  - Prueba: Que Daniel 7 une juicio, nubes e Hijo del Hombre en una visión apocalíptica y que su interpretación varía entre tradiciones, con respeto por cada una.
+  - No prueba: No impone una única identificación del Hijo del Hombre para todas las fes ni resuelve por sí solo la fecha de Daniel o de las Parábolas.
+- **[HISTORIA] 11QMelquisedec: jubileo, deudas perdonadas y fin de los tiempos** — University of Minnesota — Experts@Minnesota; Journal of Biblical Literature. https://experts.umn.edu/en/publications/this-is-the-manner-of-the-remission-implicit-legal-exegesis-in-11/
+  - Prueba: Que en el Segundo Templo se reinterpretaba la Escritura uniendo jubileo, perdón de deudas y esperanza del fin, en la misma época y ambiente de las Parábolas.
+  - No prueba: No prueba que Melquisedec ejecutara históricamente ese juicio ni que todas las comunidades judías leyeran las leyes igual; es la lectura de un grupo concreto.
+- **[HISTORIA] El Rollo de la Guerra: Miguel y Belial en el juicio final imaginado** — The Israel Museum, Jerusalem — Digital Dead Sea Scrolls. https://dss.collections.imj.org.il/war
+  - Prueba: Que una comunidad del Segundo Templo imaginaba el fin como guerra ordenada con ángeles al frente, en diálogo con Ezequiel 38-39 y Daniel 7-12.
+  - No prueba: No prueba que esa guerra de 49 años ocurriera ni que Miguel y Belial combatieran físicamente; es un plan ideal y teológico, no un parte militar.
+- **[HISTORIA] Cantos del Sacrificio del Sábado: la liturgia de los ángeles** — San Diego Natural History Museum (SDNHM), con rollos de la Israel Antiquities Authority. https://archive.sdnhm.org/scrolls/description_2.html
+  - Prueba: Que en el Segundo Templo se creía en ángeles que alaban y sirven en un templo celestial, con calendario y orden propios.
+  - No prueba: No prueba que la comunidad subiera físicamente al cielo ni cómo se usaban exactamente los cantos; el propio museo lo deja como pregunta abierta.
+- **[DOCUMENTO DESCLASIFICADO] NSA: los ovnis y el punto ciego de la inteligencia ante la sorpresa** — National Security Agency (NSA), documentos desclasificados. https://nsa.gov/portals/75/documents/news-features/declassified-documents/ufo/ufo_ic_blind_spot.pdf
+  - Prueba: Que dentro de la inteligencia estadounidense se discutió por escrito cómo el asombro distorsiona los reportes ovni y se propuso entrenar analistas contra ese sesgo.
+  - No prueba: Desclasificado no significa verdadero: no prueba naves extraterrestres ni que los casos citados fueran inexplicables; prueba una reflexión interna sobre percepción y sorpresa.
+- **[DOCUMENTO DESCLASIFICADO] Rendlesham 1980 en los archivos ovni británicos (DEFE 24/1948)** — The National Archives, Reino Unido; archivos del Ministry of Defence. https://www.nationalarchives.gov.uk/documents/aug-2009-highlights-guide.pdf
+  - Prueba: Que hubo reportes, un memorando oficial de Halt, expediente del Ministerio de Defensa y años de correspondencia, hoy consultables en el archivo nacional.
+  - No prueba: No prueba un aterrizaje extraterrestre ni marcas o radiación verificadas como de una nave; archivar y liberar un expediente no confirma la afirmación que contiene.
